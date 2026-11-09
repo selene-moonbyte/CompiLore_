@@ -1,0 +1,58 @@
+:root {
+    /* BACKGROUND */
+    --color-background: #171B32;
+    --color-surface: #211B3A;
+    --color-surface-secondary: #30234f;
+
+    /* CORE COLORS */
+    --color-primary: #7968D8;
+    --color-primary-dark: #493D82;
+    --color-secondary: #7189C8;
+
+    /* ACCENT COLORS */
+    --color-accent: #B9A5E8;
+    --color-highlight: #8999D5;
+
+    /* TEXT COLORS */
+    --color-text-primary: #F2F2FC;
+    --color-text-secondary: #A9ADC5;
+    --color-text-muted: #777B91;
+
+    /* (ADDITIONAL) LIGHT COLORS */
+    --color-lavender: #E5DDF5;
+    --color-soft-blue: #D5E0F5;
+    --color-mist: #C5C9DE;
+    --color-white: #FFFFFF;
+
+    /* BORDER */
+    --color-border: #403858;
+    --color-border-light: #D5CEE7;
+
+    /* FONT */
+    --font-heading: 'Press Start 2P', cursive;
+    --font-body: 'Space Grotesk', sans-serif;
+    --font-code: 'JetBrains Mono', monospace;
+
+    /* FONT SIZES */
+    --font-size-xs: 12px;
+    --font-size-sm: 14px;
+    --font-size-md: 16px;
+    --font-size-lg: 20px;
+    --font-size-xl: 24px;
+    --font-size-2xl: 32px;
+
+    /* SPACING */
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 24px;
+    --spacing-xl: 32px;
+    --spacing-2xl: 48px;
+    --spacing-3xl: 64px;
+
+    /* BORDER RADIUS */
+    --radius-sm: 6px;
+    --radius-md: 10px;
+    --radius-lg: 14px;
+
+}

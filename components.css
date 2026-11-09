@@ -1,0 +1,124 @@
+.btn {
+    display:inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 14px 24px;
+    border: 1px solid transparent;
+    border-radius: var(--radius-sm);
+
+    font-family: var(--font-body);
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+
+    transition: 0.2s ease;
+}
+
+body, body * {
+    cursor: none !important;
+}
+
+.pixel-cursor {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 32px;
+    height: 32px;
+
+    background-image: url("../assets/icons/COMPILORE_Comp_Pointer.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+
+    pointer-events: none;
+    z-index: 9999;
+
+    filter: drop-shadow(0 0 5px #7968d8) drop-shadow(0 0 10px #493d82);
+
+    image-rendering: pixelated;
+}
+
+.pixel-decoration {
+    position: absolute;
+    z-index: 1;
+    width: 9px;
+    height: 9px;
+    background: #B9A5E8;
+    box-shadow:
+        0 0 8px rgba(185, 165, 232, 0.8),
+        0 0 16px rgba(121, 104, 216, 0.5);
+    pointer-events: none;
+    animation: pixelfloat 4s ease-in-out infinite;
+}
+
+.pixel-one {
+    top: 15%;
+    left: 8%;
+}
+
+.pixel-two {
+    top: 30%;
+    right: 10%;
+    animation-delay: 1s;
+    background: #8999D5;
+}
+
+.pixel-three {
+    bottom: 20%;
+    left: 13%;
+    animation-delay: 2s;
+    background: #7968D8;
+}
+
+.pixel-four {
+    bottom: 15%;
+    right: 8%;
+    animation-delay: 0.5s;
+    background: #8999D5;
+}
+
+.pixel-five {
+    top: 62%;
+    left: 27%;
+    width: 6px;
+    height: 6px;
+    animation-delay: 1.5s;
+}
+
+.pixel-six {
+    top: 12%;
+    right: 29%;
+    width: 6px;
+    height: 6px;
+    animation-delay: 2.5s;
+    background: #7968D8;
+}
+
+.pixel-seven {
+    bottom: 38%;
+    right: 23%;
+    width: 7px;
+    height: 7px;
+    animation-delay: 0.8s;
+}
+
+.pixel-eight {
+    top: 52%;
+    left: 4%;
+    width: 5px;
+    height: 5px;
+    animation-delay: 1.8s;
+    background: #8999D5;
+}
+
+@keyframes pixelfloat {
+    0%, 100% {
+        transform: translateY(0);
+        opacity: 0.5;
+    }
+
+    50% {
+        transform: translateY(-12px);
+        opacity: 1;
+    }
+}

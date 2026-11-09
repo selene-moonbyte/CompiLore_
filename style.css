@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --font-heading: 'Press Start 2P', cursive;
+    --font-body: 'Space Grotesk', sans-serif;
+    --font-code: 'JetBrains Mono', monospace;
+}
+
+body {
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+h1, h2 {
+    font-family: 'Press Start 2P', cursive;
+}
+
+h3, h4, h5, h6 {
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+code, pre {
+    font-family: 'JetBrains Mono', monospace;
+}
+
+.pixel-cursor {
+    pointer-events: none;
+}
