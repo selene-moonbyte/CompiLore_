@@ -1,0 +1,62 @@
+
+/* BOX */
+
+.signup-box {
+    max-width: 460px;
+    padding: 35px 40px;
+}
+
+/* HEADER */
+
+.signup-box .login-header {
+    margin-bottom: 28px;
+}
+
+.signup-box .login-title {
+    font-size: 21px;
+}
+
+/* FORM */
+
+.signup-box .login-form {
+    gap: 16px;
+}
+
+/* CREATE ACC BUTTON */
+
+.signup-box .btn-login {
+    margin-top: 5px;
+}
+
+/* LOGIN LINK */
+
+.signup-box .signup-link {
+    margin-top: 22px;
+}
+
+/* DESIGN */
+
+@media (max-width: 768px) {
+
+    .signup-box {
+        max-width: 420px;
+        padding: 35px 28px;
+    }
+
+    .signup-box .login-title {
+        font-size: 19px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .signup-box {
+        padding: 30px 22px;
+    }
+
+    .signup-box .login-title {
+        font-size: 16px;
+    }
+
+}
