@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Profile Setup | CompiLore</title>
+
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/shared.css">
+    <link rel="stylesheet" href="css/login.css">
+    <link rel="stylesheet" href="css/profile-setup.css">
+</head>
+
+<body>
+
+    <!-- Background -->
+    <div class="login-background"></div>
+    <div class="login-overlay"></div>
+
+    <!-- Back to Homepage -->
+    <a href="index.html" class="back-home">
+        &larr; Back to Homepage
+    </a>
+
+    <!-- Container -->
+    <main class="login-container">
+
+        <div class="login-box profile-box">
+
+            <!-- Header -->
+            <div class="login-header">
+
+                <h1 class="login-title">
+                    <span id="profile-typing-title"></span><span id="profile-typing-cursor">_</span>
+                </h1>
+
+                <p id="profile-welcome"></p>
+
+            </div>
+
+            <!-- Form -->
+            <form class="profile-form" id="profile-form">
+
+                <!-- Avatar Selection -->
+                <div class="profile-selection">
+
+                    <label class="profile-label">Choose Your Avatar</label>
+
+                    <div class="avatar-grid">
+
+                        <label class="avatar-option">
+                            <input
+                                type="radio"
+                                name="avatar"
+                                value="wizard"
+                                required
+                            >
+                            <img src="assets\avatars\COMPILORE_Wizard.png" alt="Wizard Avatar">
+                        </label>
+
+                        <label class="avatar-option">
+                            <input
+                                type="radio"
+                                name="avatar"
+                                value="dragon"
+                            >
+                            <img src="assets\avatars\COMPILORE_Dragon.png" alt="Dragon Avatar">
+                        </label>
+
+                        <label class="avatar-option">
+                            <input
+                                type="radio"
+                                name="avatar"
+                                value="elf"
+                            >
+                            <img src="assets\avatars\COMPILORE_Elf.png" alt="Elf Avatar">
+                        </label>
+
+                        <label class="avatar-option">
+                            <input
+                                type="radio"
+                                name="avatar"
+                                value="witch"
+                            >
+                            <img src="assets\avatars\COMPILORE_Witch.png" alt="Witch Avatar">
+                        </label>
+
+                        <label class="avatar-option">
+                            <input
+                                type="radio"
+                                name="avatar"
+                                value="fairy"
+                            >
+                            <img src="assets\avatars\COMPILORE_Fairy.png" alt="Fairy Avatar">
+                        </label>
+
+                        <label class="avatar-option">
+                            <input
+                                type="radio"
+                                name="avatar"
+                                value="goblin"
+                            >
+                            <img src="assets\avatars\COMPILORE_Goblin.png" alt="Goblin Avatar">
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <!-- Display Name -->
+                <div class="form-group">
+                    <label for="display-name">Display Name</label>
+
+                    <input
+                        type="text"
+                        id="display-name"
+                        name="display-name"
+                        placeholder="Enter your display name"
+                        maxlength="25"
+                        required
+                    >
+                </div>
+
+                <!-- Continue Button -->
+                <button type="submit" class="btn-login">
+                    CONTINUE
+                </button>
+
+            </form>
+
+        </div>
+
+    </main>
+
+    <div class="pixel-cursor" aria-hidden="true"></div>
+    <script src="js/script.js"></script>
+    <script src="js/profile-setup.js"></script>
+
+</body>
+</html>
