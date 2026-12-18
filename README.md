@@ -11,8 +11,8 @@ Component -- Technology
 -----------------------
 Frontend | HTML, CSS, JavaScript
 Backend | C# / ASP.NET Core
-Database |
-Code Editor |
+Database | SSMS
+Code Editor | 
 C Compiler | GCC
 UI/UX Design | Figma
 
