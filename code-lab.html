@@ -1,0 +1,399 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Code Lab | CompiLore</title>
+
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/shared.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/lesson.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <aside class="sidebar">
+
+            <div class="sidebar-brand">
+                <img src="assets/logo/COMPILORE_Comp_NavLogo.png"
+                     alt="CompiLore Logo">
+                <span>CompiLore_</span>
+            </div>
+
+            <!-- User Profile -->
+            <section class="sidebar-player" aria-label="Player profile">
+                <div class="sidebar-player-avatar">
+                    <img id="dashboard-avatar"
+                         src="assets/avatars/COMPILORE_Witch.png"
+                         alt="Your Avatar">
+                </div>
+
+                <div class="sidebar-player-info">
+                    <span class="sidebar-player-label">PLAYER PROFILE</span>
+                    <strong id="profile-display-name">Adventurer</strong>
+                </div>
+            </section>
+
+            <!-- Nav -->
+            <nav class="sidebar-nav">
+
+                <span class="nav-label">MAIN MENU</span>
+
+                <a href="dashboard.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="assets/icons/COMPILORE_Dashboard Icon.png" alt="">
+                    </span>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="lesson.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="assets/icons/COMPILORE_NVLesson Icon.png" alt="">
+                    </span>
+                    <span>Lessons</span>
+                </a>
+
+                <a href="quest.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="assets/icons/COMPILORE_NVQuest Icon.png" alt="">
+                    </span>
+                    <span>Quests</span>
+                </a>
+
+                <a href="code-lab.html" class="sidebar-link active">
+                    <span class="nav-icon">
+                        <img src="assets/icons/COMPILORE_NVCode Icon.png" alt="">
+                    </span>
+                    <span>Code Lab</span>
+                </a>
+
+                <details class="sidebar-exercise-dropdown">
+                    <summary>Lesson 2: Variables and Data Types</summary>
+                    <div class="sidebar-subnav" aria-label="Exercise lessons">
+                        <a href="exercise-2-1.html">Display Your Information</a>
+                        <a href="exercise-2-2.html">Simple Addition</a>
+                        <a href="exercise-2-3.html">Student Grade</a>
+                        <a href="exercise-2-4.html">Character Display</a>
+                        <a href="exercise-2-5.html">Variable Update</a>
+                    </div>
+                </details>
+
+                <details class="sidebar-exercise-dropdown">
+                    <summary>Lesson 3: Operators in C</summary>
+                    <div class="sidebar-subnav" aria-label="Exercise lessons">
+                        <a href="exercise-3-1.html">Basic Calculator</a>
+                        <a href="exercise-3-2.html">Even or Odd</a>
+                        <a href="exercise-3-3.html">Greater Number</a>
+                        <a href="exercise-3-4.html">Assignment Operator</a>
+                        <a href="exercise-3-5.html">Age Checker</a>
+                    </div>
+                </details>
+
+                <a href="achievements.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="assets/icons/COMPILORE_NVAchievement Icon.png" alt="">
+                    </span>
+                    <span>Achievements</span>
+                </a>
+
+                <span class="nav-label account-label">ACCOUNT</span>
+
+                <a href="profile-edit.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="assets/icons/COMPILORE_My Profile Icon.png" alt="">
+                    </span>
+                    <span>My Profile</span>
+                </a>
+
+                <a href="history.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="assets/icons/COMPILORE_History Icon.png" alt="">
+                    </span>
+                    <span>History</span>
+                </a>
+
+                <a href="login.html" class="sidebar-link logout-link">
+                    <span class="nav-icon">
+                        <img src="assets/icons/COMPILORE_LogOut Icon.png" alt="">
+                    </span>
+                    <span>Log Out</span>
+                </a>
+
+            </nav>
+
+        </aside>
+
+
+        <main class="dashboard-main">
+
+            <!-- Header -->
+            <header class="dashboard-header">
+                <div class="welcome-text">
+                    <span class="welcome-label">PRACTICE YOUR SKILLS</span>
+                    <h1>Code Lab</h1>
+                    <p>Put your C programming knowledge into practice through coding exercises and challenges.</p>
+                </div>
+            </header>
+
+
+            <!-- Exercise List -->
+            <section class="lesson-section">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="section-label">C PROGRAMMING • BEGINNER</span>
+                        <h2>Available Exercises</h2>
+                    </div>
+                </div>
+
+
+                <section class="exercise-lesson" id="lesson-2-exercises">
+                    <div class="exercise-lesson-heading">
+                        <span class="exercise-group-number">LESSON 02</span>
+                        <span class="exercise-group-title">Variables and Data Types</span>
+                    </div>
+                    <div class="exercise-group-content">
+
+
+                <!-- Exercise 1 -->
+                <article class="continue-card lesson-list-card">
+
+                    <div class="lesson-icon icon-tile">
+                        <img src="assets/icons/COMPILORE_Lesson 2 Icon.png"
+                             alt="Variables and Data Types icon">
+                    </div>
+
+                    <div class="lesson-info">
+                        <span class="lesson-category">EXERCISE 1 • BEGINNER</span>
+                        <h3>Display Your Information</h3>
+                        <p>Practice declaring variables and displaying your name, age, and grade using appropriate data types.</p>
+                    </div>
+
+                    <a href="exercise-2-1.html" class="btn btn-continue">
+                        VIEW EXERCISE
+                    </a>
+
+                </article>
+
+
+                <!-- Exercise 2 -->
+                <article class="continue-card lesson-list-card">
+
+                    <div class="lesson-icon icon-tile">
+                        <img src="assets/icons/COMPILORE_Lesson 2 Icon.png"
+                             alt="Variables and Data Types icon">
+                    </div>
+
+                    <div class="lesson-info">
+                        <span class="lesson-category">EXERCISE 2 • BEGINNER</span>
+                        <h3>Simple Addition</h3>
+                        <p>Declare two integer variables, assign values to them, and display their sum.</p>
+                    </div>
+
+                    <a href="exercise-2-2.html" class="btn btn-continue">
+                        VIEW EXERCISE
+                    </a>
+
+                </article>
+
+
+                <!-- Exercise 3 -->
+                <article class="continue-card lesson-list-card">
+
+                    <div class="lesson-icon icon-tile">
+                        <img src="assets/icons/COMPILORE_Lesson 2 Icon.png"
+                             alt="Variables and Data Types icon">
+                    </div>
+
+                    <div class="lesson-info">
+                        <span class="lesson-category">EXERCISE 3 • BEGINNER</span>
+                        <h3>Student Grade</h3>
+                        <p>Store a student's grade using a float variable and display it using printf().</p>
+                    </div>
+
+                    <a href="exercise-2-3.html" class="btn btn-continue">
+                        VIEW EXERCISE
+                    </a>
+
+                </article>
+
+
+                <!-- Exercise 4 -->
+                <article class="continue-card lesson-list-card">
+
+                    <div class="lesson-icon icon-tile">
+                        <img src="assets/icons/COMPILORE_Lesson 2 Icon.png"
+                             alt="Variables and Data Types icon">
+                    </div>
+
+                    <div class="lesson-info">
+                        <span class="lesson-category">EXERCISE 4 • BEGINNER</span>
+                        <h3>Character Display</h3>
+                        <p>Create a character variable and display its assigned value using printf().</p>
+                    </div>
+
+                    <a href="exercise-2-4.html" class="btn btn-continue">
+                        VIEW EXERCISE
+                    </a>
+
+                </article>
+
+
+                <!-- Exercise 5 -->
+                <article class="continue-card lesson-list-card">
+
+                    <div class="lesson-icon icon-tile">
+                        <img src="assets/icons/COMPILORE_Lesson 2 Icon.png"
+                             alt="Variables and Data Types icon">
+                    </div>
+
+                    <div class="lesson-info">
+                        <span class="lesson-category">EXERCISE 5 • BEGINNER</span>
+                        <h3>Variable Update</h3>
+                        <p>Change the value of an existing variable and display its updated value.</p>
+                    </div>
+
+                    <a href="exercise-2-5.html" class="btn btn-continue">
+                        VIEW EXERCISE
+                    </a>
+
+                </article>
+
+                    </div>
+                </section>
+
+                <section class="exercise-lesson" id="lesson-3-exercises">
+                    <div class="exercise-lesson-heading">
+                        <span class="exercise-group-number">LESSON 03</span>
+                        <span class="exercise-group-title">Operators in C</span>
+                    </div>
+                    <div class="exercise-group-content">
+
+
+                <!-- Exercise 1 -->
+                <article class="continue-card lesson-list-card">
+
+                    <div class="lesson-icon icon-tile">
+                        <img src="assets/icons/COMPILORE_Lesson 3 Icon.png"
+                             alt="Operators icon">
+                    </div>
+
+                    <div class="lesson-info">
+                        <span class="lesson-category">EXERCISE 1 • BEGINNER</span>
+                        <h3>Basic Calculator</h3>
+                        <p>Use arithmetic operators to perform addition, subtraction, multiplication, and division.</p>
+                    </div>
+
+                    <a href="exercise-3-1.html" class="btn btn-continue">
+                        VIEW EXERCISE
+                    </a>
+
+                </article>
+
+
+                <!-- Exercise 2 -->
+                <article class="continue-card lesson-list-card">
+
+                    <div class="lesson-icon icon-tile">
+                        <img src="assets/icons/COMPILORE_Lesson 3 Icon.png"
+                             alt="Operators icon">
+                    </div>
+
+                    <div class="lesson-info">
+                        <span class="lesson-category">EXERCISE 2 • BEGINNER</span>
+                        <h3>Even or Odd</h3>
+                        <p>Use the modulus operator (%) to determine whether a number is even or odd.</p>
+                    </div>
+
+                    <a href="exercise-3-2.html" class="btn btn-continue">
+                        VIEW EXERCISE
+                    </a>
+
+                </article>
+
+
+                <!-- Exercise 3 -->
+                <article class="continue-card lesson-list-card">
+
+                    <div class="lesson-icon icon-tile">
+                        <img src="assets/icons/COMPILORE_Lesson 3 Icon.png"
+                             alt="Operators icon">
+                    </div>
+
+                    <div class="lesson-info">
+                        <span class="lesson-category">EXERCISE 3 • BEGINNER</span>
+                        <h3>Greater Number</h3>
+                        <p>Use relational operators to compare two integer values.</p>
+                    </div>
+
+                    <a href="exercise-3-3.html" class="btn btn-continue">
+                        VIEW EXERCISE
+                    </a>
+
+                </article>
+
+
+                <!-- Exercise 4 -->
+                <article class="continue-card lesson-list-card">
+
+                    <div class="lesson-icon icon-tile">
+                        <img src="assets/icons/COMPILORE_Lesson 3 Icon.png"
+                             alt="Operators icon">
+                    </div>
+
+                    <div class="lesson-info">
+                        <span class="lesson-category">EXERCISE 4 • BEGINNER</span>
+                        <h3>Assignment Operator</h3>
+                        <p>Practice using the += assignment operator to update a variable's value.</p>
+                    </div>
+
+                    <a href="exercise-3-4.html" class="btn btn-continue">
+                        VIEW EXERCISE
+                    </a>
+
+                </article>
+
+
+                <!-- Exercise 5 -->
+                <article class="continue-card lesson-list-card">
+
+                    <div class="lesson-icon icon-tile">
+                        <img src="assets/icons/COMPILORE_Lesson 3 Icon.png"
+                             alt="Operators icon">
+                    </div>
+
+                    <div class="lesson-info">
+                        <span class="lesson-category">EXERCISE 5 • BEGINNER</span>
+                        <h3>Age Checker</h3>
+                        <p>Use relational operators to check whether a person's age meets a given requirement.</p>
+                    </div>
+
+                    <a href="exercise-3-5.html" class="btn btn-continue">
+                        VIEW EXERCISE
+                    </a>
+
+                </article>
+
+                    </div>
+                </section>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <div class="pixel-cursor" aria-hidden="true"></div>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

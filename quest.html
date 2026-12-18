@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quests | CompiLore</title>
+
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/shared.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <div class="sidebar-brand">
+                <img src="assets\logo\COMPILORE_Comp_NavLogo.png" alt="CompiLore Logo">
+                <span>CompiLore_</span>
+            </div>
+
+            <section class="sidebar-player" aria-label="Player profile">
+                <div class="sidebar-player-avatar">
+                    <img id="dashboard-avatar" src="assets\avatars\COMPILORE_Witch.png" alt="Your Avatar">
+                </div>
+                <div class="sidebar-player-info">
+                    <span class="sidebar-player-label">PLAYER PROFILE</span>
+                    <strong id="profile-display-name">Adventurer</strong>
+                </div>
+            </section>
+
+            <nav class="sidebar-nav">
+                <span class="nav-label">MAIN MENU</span>
+
+                <a href="dashboard.html" class="sidebar-link">
+                    <span class="nav-icon"><img src="assets\icons\COMPILORE_Dashboard Icon.png" alt=""></span>
+                    <span>Dashboard</span>
+                </a>
+                <a href="lesson.html" class="sidebar-link">
+                    <span class="nav-icon"><img src="assets\icons\COMPILORE_NVLesson Icon.png" alt=""></span>
+                    <span>Lessons</span>
+                </a>
+                <a href="quest.html" class="sidebar-link active" aria-current="page">
+                    <span class="nav-icon"><img src="assets\icons\COMPILORE_NVQuest Icon.png" alt=""></span>
+                    <span>Quests</span>
+                </a>
+                <a href="code-lab.html" class="sidebar-link">
+                    <span class="nav-icon"><img src="assets\icons\COMPILORE_NVCode Icon.png" alt=""></span>
+                    <span>Code Lab</span>
+                </a>
+                <a href="achievements.html" class="sidebar-link">
+                    <span class="nav-icon"><img src="assets\icons\COMPILORE_NVAchievement Icon.png" alt=""></span>
+                    <span>Achievements</span>
+                </a>
+
+                <span class="nav-label account-label">ACCOUNT</span>
+
+                <a href="profile-edit.html" class="sidebar-link">
+                    <span class="nav-icon"><img src="assets\icons\COMPILORE_My Profile Icon.png" alt=""></span>
+                    <span>My Profile</span>
+                </a>
+                <a href="history.html" class="sidebar-link">
+                    <span class="nav-icon"><img src="assets\icons\COMPILORE_History Icon.png" alt=""></span>
+                    <span>History</span>
+                </a>
+                <a href="login.html" class="sidebar-link logout-link">
+                    <span class="nav-icon"><img src="assets\icons\COMPILORE_LogOut Icon.png" alt=""></span>
+                    <span>Log Out</span>
+                </a>
+            </nav>
+        </aside>
+
+        <main class="dashboard-main">
+            <header class="dashboard-header">
+                <div class="welcome-text">
+                    <span class="welcome-label">YOUR ADVENTURE AWAITS</span>
+                    <h1>Quests</h1>
+                    <p>New challenges are on their way.</p>
+                </div>
+            </header>
+
+            <section class="under-construction-card" aria-labelledby="quest-construction-title">
+                <div class="under-construction-icon icon-tile">
+                    <img src="assets\icons\COMPILORE_Quest Icon.png" alt="">
+                </div>
+                <span class="under-construction-badge">COMING SOON</span>
+                <h2 id="quest-construction-title">Quests are under construction</h2>
+                <p>We're crafting new challenges for your adventure. Check back soon!</p>
+            </section>
+        </main>
+    </div>
+
+    <div class="pixel-cursor" aria-hidden="true"></div>
+    <script src="js\script.js"></script>
+</body>
+
+</html>
