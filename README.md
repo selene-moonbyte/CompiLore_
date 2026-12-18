@@ -9,12 +9,21 @@ COMPILORE_ aims to provide a learning environment where students can understand 
 
 Component -- Technology
 -----------------------
+<<<<<<< HEAD
 Frontend | HTML, CSS, JavaScript
 Backend | C# / ASP.NET Core
 Database | SSMS
 Code Editor | 
 C Compiler | GCC
 UI/UX Design | Figma
+=======
+Frontend | HTML, CSS, JavaScript |
+Backend | C# / ASP.NET Core |
+Database | SSMS |
+Code Editor | |
+C Compiler | GCC |
+UI/UX Design | Figma & LibreSprite |
+>>>>>>> 3d09df48432175a7ded8fc3a48f0745fd694bcd6
 
 ## Project Status
 
