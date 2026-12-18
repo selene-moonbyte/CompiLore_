@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lesson 1 Quiz | CompiLore</title>
+
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/shared.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/lesson.css">
+    <link rel="stylesheet" href="css/quiz.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="sidebar-brand">
+                <img src="assets/logo/COMPILORE_Comp_NavLogo.png" alt="CompiLore Logo">
+                <span>CompiLore_</span>
+            </div>
+
+            <section class="sidebar-player" aria-label="Player profile">
+                <div class="sidebar-player-avatar">
+                    <img id="dashboard-avatar"
+                         src="assets/avatars/COMPILORE_Witch.png"
+                         alt="Your Avatar">
+                </div>
+                <div class="sidebar-player-info">
+                    <span class="sidebar-player-label">PLAYER PROFILE</span>
+                    <strong id="profile-display-name">Adventurer</strong>
+                </div>
+            </section>
+
+            <nav class="sidebar-nav">
+                <span class="nav-label">MAIN MENU</span>
+
+                <a href="dashboard.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="assets/icons/COMPILORE_Dashboard Icon.png" alt="">
+                    </span>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="lesson.html" class="sidebar-link active">
+                    <span class="nav-icon">
+                        <img src="assets/icons/COMPILORE_NVLesson Icon.png" alt="">
+                    </span>
+                    <span>Lessons</span>
+                </a>
+
+                <div class="sidebar-subnav" aria-label="Available lessons">
+                    <div class="sidebar-subnav-group">
+                        <a href="lesson-1.html">
+                            Introduction to C
+                        </a>
+                        <div class="sidebar-subnav-children" aria-label="Lesson 1 pages">
+                            <a href="lesson-1-quiz.html" aria-current="page">
+                                Lesson 1 Quiz
+                            </a>
+                        </div>
+                    </div>
+
+                    <a href="lesson-2.html">
+                        Variables and Data Types
+                    </a>
+
+                    <a href="lesson-3.html">
+                        Operators in C
+                    </a>
+                </div>
+
+                <a href="quest.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="assets/icons/COMPILORE_NVQuest Icon.png" alt="">
+                    </span>
+                    <span>Quests</span>
+                </a>
+
+                <a href="code-lab.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="assets/icons/COMPILORE_NVCode Icon.png" alt="">
+                    </span>
+                    <span>Code Lab</span>
+                </a>
+
+                <a href="achievements.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="assets/icons/COMPILORE_NVAchievement Icon.png" alt="">
+                    </span>
+                    <span>Achievements</span>
+                </a>
+
+                <span class="nav-label account-label">ACCOUNT</span>
+
+                <a href="profile-edit.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="assets/icons/COMPILORE_My Profile Icon.png" alt="">
+                    </span>
+                    <span>My Profile</span>
+                </a>
+
+                <a href="history.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="assets/icons/COMPILORE_History Icon.png" alt="">
+                    </span>
+                    <span>History</span>
+                </a>
+
+                <a href="login.html" class="sidebar-link logout-link">
+                    <span class="nav-icon">
+                        <img src="assets/icons/COMPILORE_LogOut Icon.png" alt="">
+                    </span>
+                    <span>Log Out</span>
+                </a>
+
+            </nav>
+
+        </aside>
+
+
+        <!-- Main Content -->
+        <main class="dashboard-main">
+
+            <header class="dashboard-header">
+                <div class="welcome-text">
+                    <p>LESSON 1 • QUIZ</p>
+                    <h1>INTRODUCTION TO C</h1>
+                    <p>Test your understanding of the basics of C programming.</p>
+                </div>
+            </header>
+
+
+            <!-- Quiz Content -->
+            <section class="lesson-content">
+
+                <div class="lesson-topic">
+                    <span class="lesson-number">QUIZ</span>
+                    <h2>Introduction to C Programming</h2>
+
+                    <p>
+                        Answer all questions carefully. Choose the best answer
+                        for multiple-choice questions and select all correct
+                        answers when instructed.
+                    </p>
+
+                    <p><strong>Difficulty:</strong> Beginner</p>
+                    <p><strong>Total Questions:</strong> 11</p>
+                    <p><strong>Instructions:</strong> Each question is worth 1 point.</p>
+                </div>
+
+
+                <form id="quizForm">
+
+                    <!-- QUESTION 1 -->
+                    <div class="lesson-topic quiz-question" role="group" aria-labelledby="q1-title">
+                        <h3 id="q1-title">1. Why is C considered a middle-level programming language?</h3>
+
+                        <label>
+                            <input type="radio" name="q1" value="A" required>
+                            A. Because it only works with computer hardware.
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q1" value="B">
+                            B. Because it combines high-level programming features with low-level memory and hardware operations.
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q1" value="C">
+                            C. Because it can only perform simple mathematical operations.
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q1" value="D">
+                            D. Because it does not require a compiler.
+                        </label>
+                    </div>
+
+
+                    <!-- QUESTION 2 -->
+                    <div class="lesson-topic quiz-question" role="group" aria-labelledby="q2-title">
+                        <h3 id="q2-title">2. What makes C different from many modern programming languages?</h3>
+
+                        <label>
+                            <input type="radio" name="q2" value="A" required>
+                            A. It does not support functions.
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q2" value="B">
+                            B. It automatically manages all memory.
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q2" value="C">
+                            C. It provides direct access to memory through pointers.
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q2" value="D">
+                            D. It cannot interact with hardware.
+                        </label>
+                    </div>
+
+
+                    <!-- QUESTION 3 -->
+                    <div class="lesson-topic quiz-question" role="group" aria-labelledby="q3-title">
+                        <h3 id="q3-title">3. Why was the development of C important to the UNIX operating system?</h3>
+
+                        <label>
+                            <input type="radio" name="q3" value="A" required>
+                            A. It allowed much of UNIX to be written in a portable programming language.
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q3" value="B">
+                            B. It replaced all computer hardware components.
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q3" value="C">
+                            C. It made UNIX exclusively available for mobile devices.
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q3" value="D">
+                            D. It removed the need for an operating system.
+                        </label>
+                    </div>
+
+
+                    <!-- QUESTION 4 -->
+                    <div class="lesson-topic quiz-question" role="group" aria-labelledby="q4-title">
+                        <h3 id="q4-title">4. What happens during the compilation process of a C program?</h3>
+
+                        <label>
+                            <input type="radio" name="q4" value="A" required>
+                            A. The source code is automatically converted into a website.
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q4" value="B">
+                            B. The compiler translates the source code into machine code and reports compilation errors.
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q4" value="C">
+                            C. The program is stored directly in a database.
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q4" value="D">
+                            D. The compiler automatically corrects every programming mistake.
+                        </label>
+                    </div>
+
+
+                    <!-- QUESTION 5 -->
+                    <div class="lesson-topic quiz-question" role="group" aria-labelledby="q5-title">
+                        <h3 id="q5-title">5. What is the main advantage of using C in embedded systems?</h3>
+
+                        <label>
+                            <input type="radio" name="q5" value="A" required>
+                            A. It requires large amounts of memory.
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q5" value="B">
+                            B. It only works with internet connections.
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q5" value="C">
+                            C. It provides efficient performance and allows low-level hardware interaction.
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q5" value="D">
+                            D. It automatically creates graphical interfaces.
+                        </label>
+                    </div>
+
+
+                    <!-- QUESTION 6 -->
+                    <div class="lesson-topic quiz-question" role="group" aria-labelledby="q6-title">
+                        <h3 id="q6-title">6. Consider the following code:</h3>
+
+                        <pre class="code-example"><code>#include &lt;stdio.h&gt;
+
+int main() {
+    printf("Welcome to C Programming!");
+    return 0;
+}</code></pre>
+
+                        <p>What is the purpose of <code>return 0;</code>?</p>
+
+                        <label>
+                            <input type="radio" name="q6" value="A" required>
+                            A. It prints the number zero on the screen.
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q6" value="B">
+                            B. It indicates that the program has finished successfully.
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q6" value="C">
+                            C. It restarts the program.
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q6" value="D">
+                            D. It declares a new variable.
+                        </label>
+                    </div>
+
+
+                    <!-- QUESTION 7 -->
+                    <div class="lesson-topic quiz-question" role="group" aria-labelledby="q7-title">
+                        <h3 id="q7-title">7. What is the difference between source code and machine code?</h3>
+
+                        <label>
+                            <input type="radio" name="q7" value="A" required>
+                            A. Source code is written by programmers, while machine code consists of instructions that a processor can execute.
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q7" value="B">
+                            B. Source code is stored in databases, while machine code is stored in websites.
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q7" value="C">
+                            C. Source code is always faster than machine code.
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q7" value="D">
+                            D. Both are exactly the same.
+                        </label>
+                    </div>
+
+
+                    <!-- QUESTION 8 -->
+                    <div class="lesson-topic quiz-question" role="group" aria-labelledby="q8-title">
+                        <h3 id="q8-title">8. Which statements about C programming are correct?</h3>
+
+                        <p><strong>Select all that apply.</strong></p>
+
+                        <label>
+                            <input type="checkbox" name="q8" value="A">
+                            A. C supports functions for organizing program instructions.
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="q8" value="B">
+                            B. C is commonly used in operating system development.
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="q8" value="C">
+                            C. C does not support arrays.
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="q8" value="D">
+                            D. C allows programmers to work with memory using pointers.
+                        </label>
+                    </div>
+
+
+                    <!-- QUESTION 9 -->
+                    <div class="lesson-topic quiz-question" role="group" aria-labelledby="q9-title">
+                        <h3 id="q9-title">9. True or False: A compiler can detect certain syntax errors before a C program is executed.</h3>
+
+                        <label>
+                            <input type="radio" name="q9" value="True" required>
+                            True
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q9" value="False">
+                            False
+                        </label>
+                    </div>
+
+
+                    <!-- QUESTION 10 -->
+                    <div class="lesson-topic quiz-question" role="group" aria-labelledby="q10-title">
+                        <h3 id="q10-title">10. True or False: C programming is only useful for developing desktop applications and cannot be used for hardware-related systems.</h3>
+
+                        <label>
+                            <input type="radio" name="q10" value="True" required>
+                            True
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q10" value="False">
+                            False
+                        </label>
+                    </div>
+
+
+                    <!-- QUESTION 11 -->
+                    <div class="lesson-topic quiz-question" role="group" aria-labelledby="q11-title">
+                        <h3 id="q11-title">11. True or False: The <code>printf()</code> function is used to display output on the screen in C programming.</h3>
+
+                        <label>
+                            <input type="radio" name="q11" value="True" required>
+                            True
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q11" value="False">
+                            False
+                        </label>
+                    </div>
+
+
+                    <!-- SUBMIT BUTTON -->
+                    <div class="lesson-footer">
+                        <button type="submit" class="btn btn-continue" id="submitQuiz">
+                            Submit Answers
+                        </button>
+                    </div>
+
+                </form>
+
+
+                <!-- QUIZ RESULTS -->
+                <div class="lesson-topic" id="quizResults" role="region" aria-labelledby="quiz-results-title" tabindex="-1" hidden>
+
+                    <h2 id="quiz-results-title">QUIZ RESULTS</h2>
+
+                    <h3 id="scoreText"></h3>
+
+                    <p id="resultMessage"></p>
+                    <p id="saveStatus" role="status" aria-live="polite"></p>
+
+                    <div id="answerReview"></div>
+
+                    <div class="lesson-footer">
+                        <button type="button" class="btn btn-continue" id="retryQuiz">
+                            Try Again
+                        </button>
+
+                        <a href="lesson-1.html" class="btn btn-continue">
+                            Back to Lesson 1
+                        </a>
+
+                        <a href="lesson.html" class="btn btn-continue">
+                            Back to Lesson List
+                        </a>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <div class="pixel-cursor" aria-hidden="true"></div>
+    <script src="js/script.js"></script>
+    <script src="js/lesson-1-quiz.js"></script>
+
+</body>
+
+</html>
