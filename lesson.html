@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lessons | CompiLore</title>
+
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/shared.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/lesson.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+    
+        <aside class="sidebar">
+
+            <div class="sidebar-brand">
+                <img src="assets\logo\COMPILORE_Comp_NavLogo.png"
+                     alt="CompiLore Logo">
+                <span>CompiLore_</span>
+            </div>
+
+            <!-- User Profile -->
+            <section class="sidebar-player" aria-label="Player profile">
+                <div class="sidebar-player-avatar">
+                    <img id="dashboard-avatar"
+                         src="assets\avatars\COMPILORE_Witch.png"
+                         alt="Your Avatar">
+                </div>
+
+                <div class="sidebar-player-info">
+                    <span class="sidebar-player-label">PLAYER PROFILE</span>
+                    <strong id="profile-display-name">Adventurer</strong>
+                </div>
+            </section>
+
+            <!-- Nav -->
+            <nav class="sidebar-nav">
+
+                <span class="nav-label">MAIN MENU</span>
+
+                <a href="dashboard.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="assets\icons\COMPILORE_Dashboard Icon.png" alt="">
+                    </span>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="lesson.html" class="sidebar-link active">
+                    <span class="nav-icon">
+                        <img src="\assets\icons\COMPILORE_NVLesson Icon.png" alt="">
+                    </span>
+                    <span>Lessons</span>
+                </a>
+                <div class="sidebar-subnav" aria-label="Available lessons">
+                    <a href="lesson-1.html">Introduction to C</a>
+                    <a href="lesson-2.html">Variables and Data Types</a>
+                    <a href="lesson-3.html">Operators</a>
+                </div>
+
+                <a href="quest.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="\assets\icons\COMPILORE_NVQuest Icon.png" alt="">
+                    </span>
+                    <span>Quests</span>
+                </a>
+
+                <a href="code-lab.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="\assets\icons\COMPILORE_NVCode Icon.png" alt="">
+                    </span>
+                    <span>Code Lab</span>
+                </a>
+
+                <a href="achievement.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="\assets\icons\COMPILORE_NVAchievement Icon.png" alt="">
+                    </span>
+                    <span>Achievements</span>
+                </a>
+
+                <span class="nav-label account-label">ACCOUNT</span>
+
+                <a href="profile-edit.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="\assets\icons\COMPILORE_My Profile Icon.png" alt="">
+                    </span>
+                    <span>My Profile</span>
+                </a>
+
+                <a href="history.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="\assets\icons\COMPILORE_History Icon.png" alt="">
+                    </span>
+                    <span>History</span>
+                </a>
+
+                <a href="login.html" class="sidebar-link logout-link">
+                    <span class="nav-icon">
+                        <img src="\assets\icons\COMPILORE_LogOut Icon.png" alt="">
+                    </span>
+                    <span>Log Out</span>
+                </a>
+
+            </nav>
+
+        </aside>
+
+
+        <main class="dashboard-main">
+
+            <!-- Header -->
+            <header class="dashboard-header">
+                <div class="welcome-text">
+                    <span class="welcome-label">YOUR LEARNING JOURNEY</span>
+                    <h1>Learning Archives</h1>
+                    <p>Explore the lessons and build your C programming knowledge one step at a time.</p>
+                </div>
+            </header>
+
+
+            <!-- Lesson List -->
+            <section class="lesson-section">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="section-label">C PROGRAMMING • BEGINNER</span>
+                        <h2>Available Lessons</h2>
+                    </div>
+                </div>
+
+
+                <!-- Lesson 1 -->
+                <article class="continue-card lesson-list-card">
+
+                    <div class="lesson-icon icon-tile">
+                        <img src="\assets\icons\COMPILORE_IntroToC%20Icon.png"
+                             alt="Introduction to C Programming icon">
+                    </div>
+
+                    <div class="lesson-info">
+                        <span class="lesson-category">LESSON 1 • BEGINNER</span>
+                        <h3>Introduction to C Programming</h3>
+                        <p>Learn what C programming is, its history, its uses, and how C programs work.</p>
+                    </div>
+
+                    <a href="lesson-1.html" class="btn btn-continue">
+                        VIEW LESSON
+                    </a>
+
+                </article>
+
+
+                <!-- Lesson 2 -->
+                <article class="continue-card lesson-list-card">
+
+                    <div class="lesson-icon icon-tile">
+                        <img src="assets\icons\COMPILORE_Lesson 2 Icon.png"
+                             alt="Variables and Data Types icon">
+                    </div>
+
+                    <div class="lesson-info">
+                        <span class="lesson-category">LESSON 2 • BEGINNER</span>
+                        <h3>Variables and Data Types</h3>
+                        <p>Learn how to store information using variables and understand the basic data types in C.</p>
+                    </div>
+
+                    <a href="lesson-2.html" class="btn btn-continue">
+                        VIEW LESSON
+                    </a>
+
+                </article>
+
+
+                <!-- Lesson 3 -->
+                <article class="continue-card lesson-list-card">
+
+                    <div class="lesson-icon icon-tile">
+                        <img src="assets\icons\COMPILORE_Lesson 3 Icon.png"
+                             alt="Operators icon">
+                    </div>
+
+                    <div class="lesson-info">
+                        <span class="lesson-category">LESSON 3 • BEGINNER</span>
+                        <h3>Operators</h3>
+                        <p>Discover how operators are used to perform calculations and work with values in C.</p>
+                    </div>
+
+                    <a href="lesson-3.html" class="btn btn-continue">
+                        VIEW LESSON
+                    </a>
+
+                </article>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <div class="pixel-cursor" aria-hidden="true"></div>
+    <script src="js\script.js"></script>
+    <script src="js\lesson-progress.js"></script>
+
+</body>
+</html>
