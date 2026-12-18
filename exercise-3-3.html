@@ -1,0 +1,293 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Exercise 3 | CompiLore</title>
+
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/shared.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/lesson.css">
+    <link rel="stylesheet" href="css/exercise.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <aside class="sidebar">
+
+            <div class="sidebar-brand">
+                <img src="assets/logo/COMPILORE_Comp_NavLogo.png"
+                     alt="CompiLore Logo">
+                <span>CompiLore_</span>
+            </div>
+
+            <section class="sidebar-player" aria-label="Player profile">
+                <div class="sidebar-player-avatar">
+                    <img id="dashboard-avatar"
+                         src="assets/avatars/COMPILORE_Witch.png"
+                         alt="Your Avatar">
+                </div>
+
+                <div class="sidebar-player-info">
+                    <span class="sidebar-player-label">PLAYER PROFILE</span>
+                    <strong id="profile-display-name">Adventurer</strong>
+                </div>
+            </section>
+
+            <nav class="sidebar-nav">
+
+                <span class="nav-label">MAIN MENU</span>
+
+                <a href="dashboard.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="assets/icons/COMPILORE_Dashboard Icon.png" alt="">
+                    </span>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="lesson.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="assets/icons/COMPILORE_NVLesson Icon.png" alt="">
+                    </span>
+                    <span>Lessons</span>
+                </a>
+
+                <a href="quest.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="assets/icons/COMPILORE_NVQuest Icon.png" alt="">
+                    </span>
+                    <span>Quests</span>
+                </a>
+
+                <a href="code-lab.html" class="sidebar-link active">
+                    <span class="nav-icon">
+                        <img src="assets/icons/COMPILORE_NVCode Icon.png" alt="">
+                    </span>
+                    <span>Code Lab</span>
+                </a>
+
+                <details class="sidebar-exercise-dropdown">
+                    <summary>Lesson 2: Variables and Data Types</summary>
+                    <div class="sidebar-subnav" aria-label="Exercise lessons">
+                        <a href="exercise-2-1.html">Display Your Information</a>
+                        <a href="exercise-2-2.html">Simple Addition</a>
+                        <a href="exercise-2-3.html">Student Grade</a>
+                        <a href="exercise-2-4.html">Character Display</a>
+                        <a href="exercise-2-5.html">Variable Update</a>
+                    </div>
+                </details>
+
+                <details class="sidebar-exercise-dropdown" open>
+                    <summary>Lesson 3: Operators</summary>
+                    <div class="sidebar-subnav" aria-label="Exercise lessons">
+                        <a href="exercise-3-1.html">Basic Calculator</a>
+                        <a href="exercise-3-2.html">Even or Odd</a>
+                        <a href="exercise-3-3.html" class="active">Greater Number</a>
+                        <a href="exercise-3-4.html">Assignment Operator</a>
+                        <a href="exercise-3-5.html">Age Checker</a>
+                    </div>
+                </details>
+
+                <a href="achievements.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="assets/icons/COMPILORE_NVAchievement Icon.png" alt="">
+                    </span>
+                    <span>Achievements</span>
+                </a>
+
+                <span class="nav-label account-label">ACCOUNT</span>
+
+                <a href="profile-edit.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="assets/icons/COMPILORE_My Profile Icon.png" alt="">
+                    </span>
+                    <span>My Profile</span>
+                </a>
+
+                <a href="history.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="assets/icons/COMPILORE_History Icon.png" alt="">
+                    </span>
+                    <span>History</span>
+                </a>
+
+                <a href="login.html" class="sidebar-link logout-link">
+                    <span class="nav-icon">
+                        <img src="assets/icons/COMPILORE_LogOut Icon.png" alt="">
+                    </span>
+                    <span>Log Out</span>
+                </a>
+
+            </nav>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="dashboard-main exercise-main">
+
+            <!-- EXERCISE HEADER -->
+            <header class="dashboard-header exercise-header">
+
+                <div class="welcome-text">
+
+                    <span class="welcome-label">CODE LAB • LESSON 03</span>
+
+                    <h1>Greater Number</h1>
+
+                    <p>
+                        Practice using relational operators to compare
+                        two integer values in C.
+                    </p>
+
+                </div>
+
+                <div class="exercise-id-box">
+                    <span class="exercise-id-label">EXERCISE ID</span>
+                    <strong>3</strong>
+                </div>
+
+            </header>
+
+
+            <!-- INSTRUCTIONS -->
+            <section class="exercise-instructions lesson-section">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="section-label">EXERCISE 3 • BEGINNER</span>
+                        <h2>Instructions</h2>
+                    </div>
+                </div>
+
+                <div class="lesson-topic">
+
+                    <h3>3. Greater Number</h3>
+
+                    <p>
+                        Create two integer variables, <code>a = 15</code>
+                        and <code>b = 10</code>. Use a relational operator
+                        to check whether <code>a</code> is greater than
+                        <code>b</code>.
+                    </p>
+
+                    <h3>Expected Output:</h3>
+
+                    <div class="code-example">
+                        <pre><code>Is A greater than B? 1</code></pre>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- COMPILER WORKSPACE -->
+            <section class="exercise-workspace">
+
+                <div class="exercise-workspace-heading">
+                    <span class="section-label">YOUR WORKSPACE</span>
+                    <h2>C Code Editor</h2>
+                </div>
+
+
+                <!-- CODE EDITOR -->
+                <div class="exercise-compiler-box">
+
+                    <div class="exercise-box-header">
+                        <span>CODE EDITOR</span>
+                        <span class="code-language">C LANGUAGE</span>
+                    </div>
+
+                    <textarea
+                        id="codeEditor"
+                        class="exercise-code-editor"
+                        placeholder="Write your C code here..."
+                        spellcheck="false"
+                        autocapitalize="off"
+                        autocomplete="off"
+                        autocorrect="off"
+                        aria-label="C code editor"
+                    ></textarea>
+
+                </div>
+
+
+                <!-- PROGRAM INPUT -->
+                <div class="exercise-input-box">
+
+                    <div class="exercise-box-header">
+                        <label for="programInput">PROGRAM INPUT (STDIN)</label>
+                    </div>
+
+                    <textarea
+                        id="programInput"
+                        class="exercise-program-input"
+                        placeholder="Enter input for scanf() here..."
+                        spellcheck="false"
+                        aria-label="Program input"
+                    ></textarea>
+
+                </div>
+
+
+                <!-- ACTION BUTTONS -->
+                <div class="exercise-actions">
+
+                    <button type="button" id="runCode" class="btn btn-continue">
+                        RUN CODE
+                    </button>
+
+                    <button type="button" id="submitExercise" class="btn btn-continue">
+                        SUBMIT EXERCISE
+                    </button>
+
+                    <button type="button" id="clearCode" class="btn btn-continue">
+                        CLEAR
+                    </button>
+
+                </div>
+
+
+                <!-- PROGRAM OUTPUT -->
+                <div class="exercise-output-box" id="outputSection">
+
+                    <div class="exercise-box-header">
+                        <span>PROGRAM OUTPUT</span>
+                    </div>
+
+                    <pre id="programOutput">Your program output will appear here...</pre>
+
+                </div>
+
+            </section>
+
+
+            <!-- BACK BUTTON -->
+            <div class="exercise-footer">
+                <a href="code-lab.html" class="btn btn-continue">
+                    BACK TO CODE LAB
+                </a>
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <div class="pixel-cursor" aria-hidden="true"></div>
+
+    <script src="js/script.js"></script>
+    <script src="js/exercise.js"></script>
+
+</body>
+
+</html>
