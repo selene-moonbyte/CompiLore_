@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lessons | CompiLore</title>
+
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/shared.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/lesson.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <aside class="sidebar">
+
+            <div class="sidebar-brand">
+                <img src="assets\logo\COMPILORE_Comp_NavLogo.png"
+                     alt="CompiLore Logo">
+                <span>CompiLore_</span>
+            </div>
+
+            <section class="sidebar-player" aria-label="Player profile">
+                <div class="sidebar-player-avatar">
+                    <img id="dashboard-avatar"
+                         src="assets\avatars\COMPILORE_Witch.png"
+                         alt="Your Avatar">
+                </div>
+
+                <div class="sidebar-player-info">
+                    <span class="sidebar-player-label">PLAYER PROFILE</span>
+                    <strong id="profile-display-name">Adventurer</strong>
+                </div>
+            </section>
+
+            <nav class="sidebar-nav">
+
+                <span class="nav-label">MAIN MENU</span>
+
+                <a href="dashboard.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="assets\icons\COMPILORE_Dashboard Icon.png" alt="">
+                    </span>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="lesson.html" class="sidebar-link active">
+                    <span class="nav-icon">
+                        <img src="\assets\icons\COMPILORE_NVLesson Icon.png" alt="">
+                    </span>
+                    <span>Lessons</span>
+                </a>
+
+                <div class="sidebar-subnav" aria-label="Available lessons">
+                    <a href="lesson-1.html">Introduction to C</a>
+                    <a href="lesson-2.html">Variables and Data Types</a>
+                    <a href="lesson-3.html" aria-current="page">Operators</a>
+                </div>
+
+                <a href="quest.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="\assets\icons\COMPILORE_NVQuest Icon.png" alt="">
+                    </span>
+                    <span>Quests</span>
+                </a>
+
+                <a href="code-lab.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="\assets\icons\COMPILORE_NVCode Icon.png" alt="">
+                    </span>
+                    <span>Code Lab</span>
+                </a>
+
+                <a href="achievements.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="\assets\icons\COMPILORE_NVAchievement Icon.png" alt="">
+                    </span>
+                    <span>Achievements</span>
+                </a>
+
+                <span class="nav-label account-label">ACCOUNT</span>
+
+                <a href="profile-edit.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="\assets\icons\COMPILORE_My Profile Icon.png" alt="">
+                    </span>
+                    <span>My Profile</span>
+                </a>
+
+                <a href="history.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="\assets\icons\COMPILORE_History Icon.png" alt="">
+                    </span>
+                    <span>History</span>
+                </a>
+
+                <a href="login.html" class="sidebar-link logout-link">
+                    <span class="nav-icon">
+                        <img src="\assets\icons\COMPILORE_LogOut Icon.png" alt="">
+                    </span>
+                    <span>Log Out</span>
+                </a>
+
+            </nav>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="dashboard-main">
+
+            <!-- Header -->
+            <header class="dashboard-header">
+                <div class="welcome-text">
+                    <span class="welcome-label">LESSON 3 • BEGINNER</span>
+                    <h1>OPERATORS IN C</h1>
+                    <p>Learn arithmetic, relational, and logical operators in C programming.</p>
+                </div>
+            </header>
+
+            <!-- Lesson Content -->
+            <section class="lesson-content">
+
+                <!-- Introduction -->
+                <article class="lesson-topic">
+                    <span class="section-label">WELCOME, ADVENTURER!</span>
+                    <h2>Lesson Introduction</h2>
+
+                    <p>
+                        Welcome to your third C programming lesson!
+                        In this lesson, you'll learn how operators work
+                        and how they are used to perform calculations,
+                        compare values, and combine conditions.
+                    </p>
+                </article>
+
+                <!-- Topic 1 -->
+                <article class="lesson-topic">
+                    <span class="lesson-number">01</span>
+                    <h2>What Are Operators?</h2>
+
+                    <p>
+                        Operators are symbols used to perform operations
+                        on variables and values.
+                    </p>
+
+                    <p>
+                        They allow programmers to perform calculations,
+                        compare information, and assign values in a program.
+                    </p>
+                </article>
+
+                <!-- Topic 2 -->
+                <article class="lesson-topic">
+                    <span class="lesson-number">02</span>
+                    <h2>Arithmetic Operators</h2>
+
+                    <p>
+                        Arithmetic operators are used to perform
+                        mathematical calculations.
+                    </p>
+
+                    <div class="code-explanation">
+                        <h3>+ Addition</h3>
+                        <p>Adds two values.</p>
+                    </div>
+
+                    <div class="code-explanation">
+                        <h3>- Subtraction</h3>
+                        <p>Subtracts one value from another.</p>
+                    </div>
+
+                    <div class="code-explanation">
+                        <h3>* Multiplication</h3>
+                        <p>Multiplies two values.</p>
+                    </div>
+
+                    <div class="code-explanation">
+                        <h3>/ Division</h3>
+                        <p>Divides one value by another.</p>
+                    </div>
+
+                    <div class="code-explanation">
+                        <h3>% Modulus</h3>
+                        <p>Returns the remainder after division.</p>
+                    </div>
+
+                    <p><strong>Example:</strong></p>
+
+                    <pre class="code-example"><code>int a = 10;
+int b = 3;
+
+printf("%d", a + b);</code></pre>
+
+                    <p><strong>Expected Output:</strong></p>
+
+                    <pre class="output-example">13</pre>
+                </article>
+
+                <!-- Topic 3 -->
+                <article class="lesson-topic">
+                    <span class="lesson-number">03</span>
+                    <h2>Relational Operators</h2>
+
+                    <p>
+                        Relational operators are used to compare two values.
+                        They return 1 if the condition is true and 0 if it is false.
+                    </p>
+
+                    <div class="code-explanation">
+                        <h3>== Equal to</h3>
+                        <p>Checks if two values are equal.</p>
+                    </div>
+
+                    <div class="code-explanation">
+                        <h3>!= Not equal to</h3>
+                        <p>Checks if two values are different.</p>
+                    </div>
+
+                    <div class="code-explanation">
+                        <h3>&gt; Greater than</h3>
+                        <p>Checks if the left value is greater than the right value.</p>
+                    </div>
+
+                    <div class="code-explanation">
+                        <h3>&lt; Less than</h3>
+                        <p>Checks if the left value is less than the right value.</p>
+                    </div>
+
+                    <div class="code-explanation">
+                        <h3>&gt;= Greater than or equal to</h3>
+                        <p>Checks if the left value is greater than or equal to the right value.</p>
+                    </div>
+
+                    <div class="code-explanation">
+                        <h3>&lt;= Less than or equal to</h3>
+                        <p>Checks if the left value is less than or equal to the right value.</p>
+                    </div>
+
+                    <p><strong>Example:</strong></p>
+
+                    <pre class="code-example"><code>int a = 10;
+int b = 5;
+
+printf("%d", a &gt; b);</code></pre>
+
+                    <p><strong>Expected Output:</strong></p>
+
+                    <pre class="output-example">1</pre>
+                </article>
+
+                <!-- Topic 4 -->
+                <article class="lesson-topic">
+                    <span class="lesson-number">04</span>
+                    <h2>Logical Operators</h2>
+
+                    <p>
+                        Logical operators are used to combine or reverse
+                        conditions in a program.
+                    </p>
+
+                    <div class="code-explanation">
+                        <h3>&amp;&amp; Logical AND</h3>
+                        <p>Returns true when both conditions are true.</p>
+                    </div>
+
+                    <div class="code-explanation">
+                        <h3>|| Logical OR</h3>
+                        <p>Returns true when at least one condition is true.</p>
+                    </div>
+
+                    <div class="code-explanation">
+                        <h3>! Logical NOT</h3>
+                        <p>Reverses the result of a condition.</p>
+                    </div>
+
+                    <p><strong>Example:</strong></p>
+
+                    <pre class="code-example"><code>int age = 19;
+
+printf("%d", age &gt;= 18 &amp;&amp; age &lt;= 30);</code></pre>
+
+                    <p><strong>Expected Output:</strong></p>
+
+                    <pre class="output-example">1</pre>
+                </article>
+
+                <!-- Topic 5 -->
+                <article class="lesson-topic">
+                    <span class="lesson-number">05</span>
+                    <h2>Assignment Operators</h2>
+
+                    <p>
+                        Assignment operators are used to assign values
+                        to variables or update their existing values.
+                    </p>
+
+                    <div class="code-explanation">
+                        <h3>= Assign</h3>
+                        <p>Assigns a value to a variable.</p>
+                    </div>
+
+                    <div class="code-explanation">
+                        <h3>+= Add and assign</h3>
+                        <p>Adds a value to the variable and stores the result.</p>
+                    </div>
+
+                    <div class="code-explanation">
+                        <h3>-= Subtract and assign</h3>
+                        <p>Subtracts a value from the variable and stores the result.</p>
+                    </div>
+
+                    <div class="code-explanation">
+                        <h3>*= Multiply and assign</h3>
+                        <p>Multiplies the variable by a value and stores the result.</p>
+                    </div>
+
+                    <div class="code-explanation">
+                        <h3>/= Divide and assign</h3>
+                        <p>Divides the variable by a value and stores the result.</p>
+                    </div>
+
+                    <div class="code-explanation">
+                        <h3>%= Modulus and assign</h3>
+                        <p>Stores the remainder after division.</p>
+                    </div>
+
+                    <p><strong>Example:</strong></p>
+
+                    <pre class="code-example"><code>int number = 10;
+
+number += 5;
+
+printf("%d", number);</code></pre>
+
+                    <p><strong>Expected Output:</strong></p>
+
+                    <pre class="output-example">15</pre>
+                </article>
+
+                <!-- Topic 6 -->
+                <article class="lesson-topic">
+                    <span class="lesson-number">06</span>
+                    <h2>Complete C Program</h2>
+
+                    <p>
+                        Let's combine what we've learned by using
+                        arithmetic operators in one C program.
+                    </p>
+
+                    <pre class="code-example"><code>#include &lt;stdio.h&gt;
+
+int main() {
+    int a = 10;
+    int b = 5;
+
+    printf("Addition: %d\n", a + b);
+    printf("Subtraction: %d\n", a - b);
+    printf("Multiplication: %d\n", a * b);
+    printf("Division: %d\n", a / b);
+
+    return 0;
+}</code></pre>
+                </article>
+
+                <!-- Topic 7 -->
+                <article class="lesson-topic">
+                    <span class="lesson-number">07</span>
+                    <h2>Expected Output</h2>
+
+                    <p>When you run the program, the output will be:</p>
+
+                    <pre class="output-example">Addition: 15
+Subtraction: 5
+Multiplication: 50
+Division: 2</pre>
+                </article>
+
+                <!-- Lesson Summary -->
+                <article class="lesson-topic lesson-summary">
+                    <span class="section-label">LESSON SUMMARY</span>
+                    <h2>What You've Learned</h2>
+
+                    <ul>
+                        <li>Operators perform operations on values and variables.</li>
+                        <li>Arithmetic operators perform mathematical calculations.</li>
+                        <li>Relational operators compare two values.</li>
+                        <li>Logical operators combine or reverse conditions.</li>
+                        <li>Assignment operators assign or update variable values.</li>
+                    </ul>
+                </article>
+
+                <!-- Start Quiz -->
+                <div class="lesson-footer">
+                    <p>Finished studying this lesson?</p>
+                    <a href="lesson-3-quiz.html" class="btn btn-continue">
+                        START QUIZ →
+                    </a>
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <div class="pixel-cursor" aria-hidden="true"></div>
+    <script src="js\script.js"></script>
+    <script src="js\lesson-progress.js"></script>
+
+</body>
+</html>
