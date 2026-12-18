@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lessons | CompiLore</title>
+
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/shared.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/lesson.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <aside class="sidebar">
+
+            <div class="sidebar-brand">
+                <img src="assets\logo\COMPILORE_Comp_NavLogo.png"
+                     alt="CompiLore Logo">
+                <span>CompiLore_</span>
+            </div>
+
+            <section class="sidebar-player" aria-label="Player profile">
+                <div class="sidebar-player-avatar">
+                    <img id="dashboard-avatar"
+                         src="assets\avatars\COMPILORE_Witch.png"
+                         alt="Your Avatar">
+                </div>
+
+                <div class="sidebar-player-info">
+                    <span class="sidebar-player-label">PLAYER PROFILE</span>
+                    <strong id="profile-display-name">Adventurer</strong>
+                </div>
+            </section>
+
+            <nav class="sidebar-nav">
+
+                <span class="nav-label">MAIN MENU</span>
+
+                <a href="dashboard.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="assets\icons\COMPILORE_Dashboard Icon.png" alt="">
+                    </span>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="lesson.html" class="sidebar-link active">
+                    <span class="nav-icon">
+                        <img src="\assets\icons\COMPILORE_NVLesson Icon.png" alt="">
+                    </span>
+                    <span>Lessons</span>
+                </a>
+
+                <div class="sidebar-subnav" aria-label="Available lessons">
+                    <a href="lesson-1.html">Introduction to C</a>
+                    <a href="lesson-2.html" aria-current="page">Variables and Data Types</a>
+                    <a href="lesson-3.html">Operators</a>
+                </div>
+
+                <a href="quest.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="\assets\icons\COMPILORE_NVQuest Icon.png" alt="">
+                    </span>
+                    <span>Quests</span>
+                </a>
+
+                <a href="code-lab.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="\assets\icons\COMPILORE_NVCode Icon.png" alt="">
+                    </span>
+                    <span>Code Lab</span>
+                </a>
+
+                <a href="achievements.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="\assets\icons\COMPILORE_NVAchievement Icon.png" alt="">
+                    </span>
+                    <span>Achievements</span>
+                </a>
+
+                <span class="nav-label account-label">ACCOUNT</span>
+
+                <a href="profile-edit.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="\assets\icons\COMPILORE_My Profile Icon.png" alt="">
+                    </span>
+                    <span>My Profile</span>
+                </a>
+
+                <a href="history.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="\assets\icons\COMPILORE_History Icon.png" alt="">
+                    </span>
+                    <span>History</span>
+                </a>
+
+                <a href="login.html" class="sidebar-link logout-link">
+                    <span class="nav-icon">
+                        <img src="\assets\icons\COMPILORE_LogOut Icon.png" alt="">
+                    </span>
+                    <span>Log Out</span>
+                </a>
+
+            </nav>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="dashboard-main">
+
+            <!-- Header -->
+            <header class="dashboard-header">
+                <div class="welcome-text">
+                    <span class="welcome-label">LESSON 2 • BEGINNER</span>
+                    <h1>VARIABLES AND DATA TYPES</h1>
+                    <p>Learn how variables and data types work in C programming.</p>
+                </div>
+            </header>
+
+            <!-- Lesson Content -->
+            <section class="lesson-content">
+
+                <!-- Introduction -->
+                <article class="lesson-topic">
+                    <span class="section-label">WELCOME, ADVENTURER!</span>
+                    <h2>Lesson Introduction</h2>
+
+                    <p>
+                        Welcome to your second C programming lesson!
+                        In this lesson, you'll learn how variables store
+                        information and how different data types determine
+                        what kind of values they can hold.
+                    </p>
+                </article>
+
+                <!-- Topic 1 -->
+                <article class="lesson-topic">
+                    <span class="lesson-number">01</span>
+                    <h2>What Are Variables?</h2>
+
+                    <p>
+                        A variable is a named storage location in computer
+                        memory where a program can store data.
+                    </p>
+
+                    <p>
+                        Each variable has a name and a data type that
+                        determines what kind of value it can store.
+                    </p>
+                </article>
+
+                <!-- Topic 2 -->
+                <article class="lesson-topic">
+                    <span class="lesson-number">02</span>
+                    <h2>Variable Declaration</h2>
+
+                    <p>
+                        Before using a variable in C, you must declare it.
+                        Declaration tells the program the variable's data
+                        type and name.
+                    </p>
+
+                    <p><strong>Syntax:</strong></p>
+
+                    <pre class="code-example"><code>data_type variable_name;</code></pre>
+
+                    <p><strong>Example:</strong></p>
+
+                    <pre class="code-example"><code>int age;
+float grade;
+char letter;</code></pre>
+                </article>
+
+                <!-- Topic 3 -->
+                <article class="lesson-topic">
+                    <span class="lesson-number">03</span>
+                    <h2>Variable Initialization</h2>
+
+                    <p>
+                        Initialization means giving a variable its initial
+                        value when it is declared.
+                    </p>
+
+                    <p><strong>Example:</strong></p>
+
+                    <pre class="code-example"><code>int age = 19;
+float grade = 95.5;
+char letter = 'A';</code></pre>
+                </article>
+
+                <!-- Topic 4 -->
+                <article class="lesson-topic">
+                    <span class="lesson-number">04</span>
+                    <h2>Basic Data Types in C</h2>
+
+                    <p>
+                        Data types specify the kind of value a variable
+                        can store. Here are four basic data types in C:
+                    </p>
+
+                    <div class="code-explanation">
+                        <h3>int</h3>
+                        <p>Stores whole numbers.</p>
+                        <pre class="code-example"><code>int age = 19;</code></pre>
+                    </div>
+
+                    <div class="code-explanation">
+                        <h3>float</h3>
+                        <p>Stores decimal numbers.</p>
+                        <pre class="code-example"><code>float price = 25.50;</code></pre>
+                    </div>
+
+                    <div class="code-explanation">
+                        <h3>double</h3>
+                        <p>Stores decimal numbers with greater precision.</p>
+                        <pre class="code-example"><code>double distance = 123.456;</code></pre>
+                    </div>
+
+                    <div class="code-explanation">
+                        <h3>char</h3>
+                        <p>Stores a single character.</p>
+                        <pre class="code-example"><code>char grade = 'A';</code></pre>
+                    </div>
+                </article>
+
+                <!-- Topic 5 -->
+                <article class="lesson-topic">
+                    <span class="lesson-number">05</span>
+                    <h2>Example of a C Program</h2>
+
+                    <p>
+                        Let's combine what we've learned by creating
+                        a simple C program that declares and initializes
+                        variables using different data types.
+                    </p>
+
+                    <pre class="code-example"><code>#include &lt;stdio.h&gt;
+
+int main() {
+    int age = 19;
+    float grade = 95.5;
+    char letter = 'A';
+
+    printf("Age: %d\n", age);
+    printf("Grade: %.1f\n", grade);
+    printf("Letter: %c\n", letter);
+
+    return 0;
+}</code></pre>
+                </article>
+
+                <!-- Topic 6 -->
+                <article class="lesson-topic">
+                    <span class="lesson-number">06</span>
+                    <h2>Explanation of the Code</h2>
+
+                    <div class="code-explanation">
+                        <h3>int age = 19;</h3>
+                        <p>
+                            Creates an integer variable named age
+                            and assigns it the value 19.
+                        </p>
+                    </div>
+
+                    <div class="code-explanation">
+                        <h3>float grade = 95.5;</h3>
+                        <p>
+                            Creates a variable named grade that stores
+                            a decimal value.
+                        </p>
+                    </div>
+
+                    <div class="code-explanation">
+                        <h3>char letter = 'A';</h3>
+                        <p>
+                            Creates a character variable named letter
+                            and assigns it the character 'A'.
+                        </p>
+                    </div>
+
+                    <div class="code-explanation">
+                        <h3>printf()</h3>
+                        <p>
+                            Displays the values of the variables.
+                            The format specifiers %d, %.1f, and %c
+                            are used for int, float, and char values.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Topic 7 -->
+                <article class="lesson-topic">
+                    <span class="lesson-number">07</span>
+                    <h2>Expected Output</h2>
+
+                    <p>When you run the program, the output will be:</p>
+
+                    <pre class="output-example">Age: 19
+Grade: 95.5
+Letter: A</pre>
+                </article>
+
+                <!-- Lesson Summary -->
+                <article class="lesson-topic lesson-summary">
+                    <span class="section-label">LESSON SUMMARY</span>
+                    <h2>What You've Learned</h2>
+
+                    <ul>
+                        <li>Variables store information in a program.</li>
+                        <li>Every variable has a data type.</li>
+                        <li>Declaration creates a variable.</li>
+                        <li>Initialization assigns an initial value.</li>
+                        <li>Common C data types include int, float, double, and char.</li>
+                    </ul>
+                </article>
+
+                <!-- Start Quiz -->
+                <div class="lesson-footer">
+                    <p>Finished studying this lesson?</p>
+                    <a href="lesson-2-quiz.html" class="btn btn-continue">
+                        START QUIZ →
+                    </a>
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <div class="pixel-cursor" aria-hidden="true"></div>
+    <script src="js\script.js"></script>
+    <script src="js\lesson-progress.js"></script>
+
+</body>
+</html>

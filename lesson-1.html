@@ -1,0 +1,317 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lessons | CompiLore</title>
+
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/shared.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/lesson.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <aside class="sidebar">
+
+            <div class="sidebar-brand">
+                <img src="assets\logo\COMPILORE_Comp_NavLogo.png"
+                     alt="CompiLore Logo">
+                <span>CompiLore_</span>
+            </div>
+
+            <section class="sidebar-player" aria-label="Player profile">
+                <div class="sidebar-player-avatar">
+                    <img id="dashboard-avatar"
+                         src="assets\avatars\COMPILORE_Witch.png"
+                         alt="Your Avatar">
+                </div>
+
+                <div class="sidebar-player-info">
+                    <span class="sidebar-player-label">PLAYER PROFILE</span>
+                    <strong id="profile-display-name">Adventurer</strong>
+                </div>
+            </section>
+
+            <nav class="sidebar-nav">
+
+                <span class="nav-label">MAIN MENU</span>
+
+                <a href="dashboard.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="assets\icons\COMPILORE_Dashboard Icon.png" alt="">
+                    </span>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="lesson.html" class="sidebar-link active">
+                    <span class="nav-icon">
+                        <img src="\assets\icons\COMPILORE_NVLesson Icon.png" alt="">
+                    </span>
+                    <span>Lessons</span>
+                </a>
+                <div class="sidebar-subnav" aria-label="Available lessons">
+                    <a href="lesson-1.html" aria-current="page">Introduction to C</a>
+                    <a href="lesson-2.html">Variables and Data Types</a>
+                    <a href="lesson-3.html">Operators</a>
+                </div>
+
+                <a href="quest.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="\assets\icons\COMPILORE_NVQuest Icon.png" alt="">
+                    </span>
+                    <span>Quests</span>
+                </a>
+
+                <a href="code-lab.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="\assets\icons\COMPILORE_NVCode Icon.png" alt="">
+                    </span>
+                    <span>Code Lab</span>
+                </a>
+
+                <a href="achievements.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="\assets\icons\COMPILORE_NVAchievement Icon.png" alt="">
+                    </span>
+                    <span>Achievements</span>
+                </a>
+
+                <span class="nav-label account-label">ACCOUNT</span>
+
+                <a href="profile-edit.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="\assets\icons\COMPILORE_My Profile Icon.png" alt="">
+                    </span>
+                    <span>My Profile</span>
+                </a>
+
+                <a href="history.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="\assets\icons\COMPILORE_History Icon.png" alt="">
+                    </span>
+                    <span>History</span>
+                </a>
+
+                <a href="login.html" class="sidebar-link logout-link">
+                    <span class="nav-icon">
+                        <img src="\assets\icons\COMPILORE_LogOut Icon.png" alt="">
+                    </span>
+                    <span>Log Out</span>
+                </a>
+
+            </nav>
+
+        </aside>
+
+
+        
+        <!-- Main Content -->
+        <main class="dashboard-main">
+
+            <!-- Header -->
+            <header class="dashboard-header">
+                <div class="welcome-text">
+                    <span class="welcome-label">LESSON 1 • BEGINNER</span>
+                    <h1>INTRODUCTION TO C</h1>
+                    <p>Discover the foundations of C programming and how it works.</p>
+                </div>
+            </header>
+
+            <!-- Lesson Content -->
+            <section class="lesson-content">
+
+                <!-- Introduction -->
+                <article class="lesson-topic">
+                    <span class="section-label">WELCOME, ADVENTURER!</span>
+                    <h2>Introduction</h2>
+
+                    <p>
+                        Welcome to your first C programming lesson! Before writing
+                        programs, let's understand what C is, where it came from,
+                        and why it remains an important programming language.
+                    </p>
+                </article>
+
+                <!-- Topic 1 -->
+                <article class="lesson-topic">
+                    <span class="lesson-number">01</span>
+                    <h2>What is C Programming?</h2>
+
+                    <p>
+                        C is a general-purpose programming language developed by
+                        Dennis Ritchie at Bell Laboratories in the early 1970s.
+                        It is known for its efficiency, speed, and flexibility.
+                    </p>
+
+                    <p>
+                        C is widely used to create operating systems, embedded
+                        systems, compilers, and other types of software.
+                    </p>
+                </article>
+
+                <!-- Topic 2 -->
+                <article class="lesson-topic">
+                    <span class="lesson-number">02</span>
+                    <h2>History of C</h2>
+
+                    <p>
+                        C was developed around 1972 by Dennis Ritchie at
+                        Bell Laboratories. It was created as an improvement
+                        over an earlier programming language called B.
+                    </p>
+
+                    <p>
+                        Over time, C became one of the most influential
+                        programming languages and helped shape many modern
+                        programming languages.
+                    </p>
+                </article>
+
+                <!-- Topic 3 -->
+                <article class="lesson-topic">
+                    <span class="lesson-number">03</span>
+                    <h2>Uses of C</h2>
+
+                    <p>C is commonly used in different areas of computing, such as:</p>
+
+                    <ul>
+                        <li>Operating systems</li>
+                        <li>Embedded systems</li>
+                        <li>Compilers</li>
+                        <li>System software</li>
+                        <li>Efficient applications</li>
+                    </ul>
+                </article>
+
+                <!-- Topic 4 -->
+                <article class="lesson-topic">
+                    <span class="lesson-number">04</span>
+                    <h2>How a C Program Works</h2>
+
+                    <p>
+                        A C program begins as source code written by a programmer.
+                        Before the computer can execute it, the source code must
+                        be translated into machine code using a compiler.
+                    </p>
+
+                    <div class="process-flow">
+                        <div class="process-step">Source Code</div>
+                        <span>→</span>
+                        <div class="process-step">Compiler</div>
+                        <span>→</span>
+                        <div class="process-step">Machine Code</div>
+                    </div>
+
+                    <p>
+                        Once successfully compiled, the program can be executed
+                        by the computer.
+                    </p>
+                </article>
+
+                <!-- Topic 5 -->
+                <article class="lesson-topic">
+                    <span class="lesson-number">05</span>
+                    <h2>Your First C Program</h2>
+
+                    <p>
+                        Let's look at a simple C program that displays
+                        "Hello, World!" on the screen.
+                    </p>
+
+                    <pre class="code-example"><code>#include &lt;stdio.h&gt;
+
+                    int main() {
+                        printf("Hello, World!");
+                        return 0;
+                    }</code></pre>
+                            </article>
+
+                <!-- Topic 6 -->
+                <article class="lesson-topic">
+                    <span class="lesson-number">06</span>
+                    <h2>Explanation of the Code</h2>
+
+                    <div class="code-explanation">
+                        <h3>#include &lt;stdio.h&gt;</h3>
+                        <p>
+                            Includes the standard input/output library, which
+                            allows us to use functions such as printf().
+                        </p>
+                    </div>
+
+                    <div class="code-explanation">
+                        <h3>int main()</h3>
+                        <p>
+                            The main function is where the execution of a
+                            C program begins.
+                        </p>
+                    </div>
+
+                    <div class="code-explanation">
+                        <h3>printf("Hello, World!");</h3>
+                        <p>
+                            Displays the text "Hello, World!" on the screen.
+                        </p>
+                    </div>
+
+                    <div class="code-explanation">
+                        <h3>return 0;</h3>
+                        <p>
+                            Indicates that the program has finished successfully.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Topic 7 -->
+                <article class="lesson-topic">
+                    <span class="lesson-number">07</span>
+                    <h2>Expected Output</h2>
+
+                    <p>When you run the program, the output will be:</p>
+
+                    <pre class="output-example">Hello, World!</pre>
+                </article>
+
+                <!-- Lesson Summary -->
+                <article class="lesson-topic lesson-summary">
+                    <span class="section-label">LESSON SUMMARY</span>
+                    <h2>What You've Learned</h2>
+
+                    <ul>
+                        <li>C is a general-purpose programming language.</li>
+                        <li>C was developed by Dennis Ritchie around 1972.</li>
+                        <li>C is used in operating systems, embedded systems, and more.</li>
+                        <li>A compiler translates C source code into machine code.</li>
+                        <li>A C program begins execution in the main() function.</li>
+                    </ul>
+                </article>
+
+                <!-- Start Quiz -->
+                <div class="lesson-footer">
+                    <p>Finished studying this lesson?</p>
+                    <a href="lesson-1-quiz.html" class="btn btn-continue">
+                        START QUIZ →
+                    </a>
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <div class="pixel-cursor" aria-hidden="true"></div>
+    <script src="js\script.js"></script>
+    <script src="js\lesson-progress.js"></script>
+
+</body>
+</html>
