@@ -9,6 +9,46 @@ const runCodeButton = document.getElementById("runCode");
 const submitExerciseButton = document.getElementById("submitExercise");
 const clearCodeButton = document.getElementById("clearCode");
 
+const exerciseSubmissionsKey = "compiloreExerciseSubmissions";
+
+function saveExerciseSubmission(code) {
+    try {
+        const savedSubmissions = localStorage.getItem(exerciseSubmissionsKey);
+        const submissions = savedSubmissions ? JSON.parse(savedSubmissions) : [];
+
+        if (!Array.isArray(submissions)) {
+            throw new TypeError("Saved exercise submissions must be an array.");
+        }
+
+        const submittedAt = new Date();
+        const exerciseTitle = document.querySelector(".exercise-header h1").textContent.trim();
+        const submissionId = "SUB-" + submittedAt.getTime() + "-" +
+            Math.random().toString(36).slice(2, 8).toUpperCase();
+
+        submissions.unshift({
+            id: submissionId,
+            exercise: exerciseTitle,
+            language: "C",
+            status: code.trim() ? "completed" : "incomplete",
+            submittedAt: submittedAt.toISOString(),
+            code: code,
+            input: programInput.value,
+            testsPassed: 0,
+            testsFailed: 0,
+            successful: false,
+            compilerOutput: code.trim()
+                ? "The C compiler is not connected yet. Compiler output is unavailable."
+                : "No code was provided, so the compiler could not run."
+        });
+
+        localStorage.setItem(exerciseSubmissionsKey, JSON.stringify(submissions));
+        return true;
+    } catch (error) {
+        console.error("Could not save the exercise submission to history.", error);
+        return false;
+    }
+}
+
 
 // Note: This is for displaying program outputs
 
@@ -40,17 +80,24 @@ runCodeButton.addEventListener("click", function () {
 
 submitExerciseButton.addEventListener("click", function () {
 
-    const code = codeEditor.value.trim();
+    const code = codeEditor.value;
+    const saved = saveExerciseSubmission(code);
 
-    if (code === "") {
-        displayOutput("Please write your C code before submitting the exercise.");
+    if (code.trim() === "") {
+        displayOutput(
+            "Please write your C code before submitting the exercise." +
+            (saved ? "\n\nThis incomplete attempt was added to your submission history." :
+                "\n\nThe attempt could not be saved to your submission history.")
+        );
         return;
     }
 
     displayOutput(
         "Your code is ready for submission!\n\n" +
         "The exercise checking system is not connected yet.\n" +
-        "Your answer cannot be evaluated at this time."
+        "Your answer cannot be evaluated at this time." +
+        (saved ? "\n\nYour submission was added to submission history." :
+            "\n\nYour submission could not be saved to submission history.")
     );
 
 });

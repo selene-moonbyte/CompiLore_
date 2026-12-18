@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submission Details | CompiLore</title>
+
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/shared.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/history.css">
+</head>
+
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <div class="sidebar-brand">
+                <img src="assets/logo/COMPILORE_Comp_NavLogo.png" alt="CompiLore Logo">
+                <span>CompiLore_</span>
+            </div>
+
+            <section class="sidebar-player" aria-label="Player profile">
+                <div class="sidebar-player-avatar">
+                    <img id="dashboard-avatar" src="assets/avatars/COMPILORE_Witch.png" alt="Your Avatar">
+                </div>
+                <div class="sidebar-player-info">
+                    <span class="sidebar-player-label">PLAYER PROFILE</span>
+                    <strong id="profile-display-name">Adventurer</strong>
+                </div>
+            </section>
+
+            <nav class="sidebar-nav">
+                <span class="nav-label">MAIN MENU</span>
+
+                <a href="dashboard.html" class="sidebar-link">
+                    <span class="nav-icon"><img src="assets/icons/COMPILORE_Dashboard Icon.png" alt=""></span>
+                    <span>Dashboard</span>
+                </a>
+                <a href="lesson.html" class="sidebar-link">
+                    <span class="nav-icon"><img src="assets/icons/COMPILORE_NVLesson Icon.png" alt=""></span>
+                    <span>Lessons</span>
+                </a>
+                <a href="quest.html" class="sidebar-link">
+                    <span class="nav-icon"><img src="assets/icons/COMPILORE_NVQuest Icon.png" alt=""></span>
+                    <span>Quests</span>
+                </a>
+                <a href="code-lab.html" class="sidebar-link">
+                    <span class="nav-icon"><img src="assets/icons/COMPILORE_NVCode Icon.png" alt=""></span>
+                    <span>Code Lab</span>
+                </a>
+                <a href="achievements.html" class="sidebar-link">
+                    <span class="nav-icon"><img src="assets/icons/COMPILORE_NVAchievement Icon.png" alt=""></span>
+                    <span>Achievements</span>
+                </a>
+
+                <span class="nav-label account-label">ACCOUNT</span>
+
+                <a href="profile-edit.html" class="sidebar-link">
+                    <span class="nav-icon"><img src="assets/icons/COMPILORE_My Profile Icon.png" alt=""></span>
+                    <span>My Profile</span>
+                </a>
+                <a href="history.html" class="sidebar-link active" aria-current="page">
+                    <span class="nav-icon"><img src="assets/icons/COMPILORE_History Icon.png" alt=""></span>
+                    <span>History</span>
+                </a>
+                <a href="login.html" class="sidebar-link logout-link">
+                    <span class="nav-icon"><img src="assets/icons/COMPILORE_LogOut Icon.png" alt=""></span>
+                    <span>Log Out</span>
+                </a>
+            </nav>
+        </aside>
+
+        <main class="dashboard-main submission-details-main">
+            <header class="dashboard-header">
+                <div class="welcome-text">
+                    <span class="welcome-label">SUBMISSION HISTORY</span>
+                    <h1 id="submission-page-title">Submission Details</h1>
+                    <p>Review the submitted code and compiler results for this exercise.</p>
+                </div>
+            </header>
+
+            <p class="submission-detail-error" id="submission-detail-error" role="alert" hidden></p>
+
+            <section class="submission-detail-card" aria-labelledby="submission-info-heading">
+                <h2 id="submission-info-heading">SUBMISSION INFORMATION</h2>
+                <dl class="submission-detail-list">
+                    <div><dt>Submission ID</dt><dd id="submission-id">Loading...</dd></div>
+                    <div><dt>Exercise</dt><dd id="submission-exercise">Loading...</dd></div>
+                    <div><dt>Language</dt><dd id="submission-language">Loading...</dd></div>
+                    <div>
+                        <dt>Status</dt>
+                        <dd><span class="submission-status" id="submission-status">Loading...</span></dd>
+                    </div>
+                    <div><dt>Date Submitted</dt><dd id="submission-date">Loading...</dd></div>
+                </dl>
+            </section>
+
+            <section class="submission-detail-card" aria-labelledby="submitted-code-heading">
+                <h2 id="submitted-code-heading">SUBMITTED C CODE</h2>
+                <pre class="submission-code" id="submission-code"></pre>
+            </section>
+
+            <section class="submission-detail-card" aria-labelledby="compiler-results-heading">
+                <h2 id="compiler-results-heading">COMPILER RESULTS</h2>
+                <div class="submission-compiler-results">
+                    <p><span class="submission-result-label">Tests Passed</span><strong id="tests-passed">0</strong></p>
+                    <p><span class="submission-result-label">Tests Failed</span><strong id="tests-failed">0</strong></p>
+                    <p><span class="submission-result-label">Successful</span><strong id="submission-successful">No</strong></p>
+                </div>
+                <h2>Compiler Output</h2>
+                <pre class="submission-code" id="compiler-output"></pre>
+            </section>
+
+            <div class="submission-detail-footer">
+                <a href="history.html" class="btn btn-continue">BACK TO SUBMISSION HISTORY</a>
+            </div>
+        </main>
+    </div>
+
+    <div class="pixel-cursor" aria-hidden="true"></div>
+    <script src="js/script.js"></script>
+    <script src="js/submission-details.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>History | CompiLore</title>
+
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/shared.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/history.css">
+</head>
+
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <div class="sidebar-brand">
+                <img src="assets\logo\COMPILORE_Comp_NavLogo.png" alt="CompiLore Logo">
+                <span>CompiLore_</span>
+            </div>
+
+            <section class="sidebar-player" aria-label="Player profile">
+                <div class="sidebar-player-avatar">
+                    <img id="dashboard-avatar" src="assets\avatars\COMPILORE_Witch.png" alt="Your Avatar">
+                </div>
+                <div class="sidebar-player-info">
+                    <span class="sidebar-player-label">PLAYER PROFILE</span>
+                    <strong id="profile-display-name">Adventurer</strong>
+                </div>
+            </section>
+
+            <nav class="sidebar-nav">
+                <span class="nav-label">MAIN MENU</span>
+
+                <a href="dashboard.html" class="sidebar-link">
+                    <span class="nav-icon"><img src="assets\icons\COMPILORE_Dashboard Icon.png" alt=""></span>
+                    <span>Dashboard</span>
+                </a>
+                <a href="lesson.html" class="sidebar-link">
+                    <span class="nav-icon"><img src="assets\icons\COMPILORE_NVLesson Icon.png" alt=""></span>
+                    <span>Lessons</span>
+                </a>
+                <a href="quest.html" class="sidebar-link">
+                    <span class="nav-icon"><img src="assets\icons\COMPILORE_NVQuest Icon.png" alt=""></span>
+                    <span>Quests</span>
+                </a>
+                <a href="#" class="sidebar-link">
+                    <span class="nav-icon"><img src="assets\icons\COMPILORE_NVCode Icon.png" alt=""></span>
+                    <span>Code Lab</span>
+                </a>
+                <a href="achievements.html" class="sidebar-link">
+                    <span class="nav-icon"><img src="assets\icons\COMPILORE_NVAchievement Icon.png" alt=""></span>
+                    <span>Achievements</span>
+                </a>
+
+                <span class="nav-label account-label">ACCOUNT</span>
+
+                <a href="profile-edit.html" class="sidebar-link">
+                    <span class="nav-icon"><img src="assets\icons\COMPILORE_My Profile Icon.png" alt=""></span>
+                    <span>My Profile</span>
+                </a>
+                <a href="history.html" class="sidebar-link active" aria-current="page">
+                    <span class="nav-icon">
+                        <img src="assets/icons/COMPILORE_History Icon.png" alt="">
+                    </span>
+                    <span>History</span>
+                </a>
+                <a href="login.html" class="sidebar-link logout-link">
+                    <span class="nav-icon"><img src="assets\icons\COMPILORE_LogOut Icon.png" alt=""></span>
+                    <span>Log Out</span>
+                </a>
+            </nav>
+        </aside>
+
+        <main class="dashboard-main">
+            <header class="dashboard-header">
+                <div class="welcome-text">
+                    <h1>History</h1>
+                    <p>Review your quiz results or retry lessons you have not passed yet.</p>
+                </div>
+            </header>
+
+            <section class="history-section" aria-label="Quiz attempt history">
+                <div class="section-heading">
+                    <div>
+                        <span class="section-label">QUIZ ATTEMPT RECORDS</span>
+                    </div>
+                </div>
+                <div class="history-table-wrap">
+                    <table class="history-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">Quiz</th>
+                                <th scope="col">Score</th>
+                                <th scope="col">Percentage</th>
+                                <th scope="col">Result</th>
+                                <th scope="col">Completed</th>
+                                <th scope="col">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="history-table-body"></tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="history-section submission-history-section" aria-label="C exercise submission history">
+                <div class="section-heading">
+                    <div>
+                        <span class="section-label">SUBMISSION HISTORY</span>
+                    </div>
+                </div>
+                <div class="history-table-wrap">
+                    <table class="history-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">Submission ID</th>
+                                <th scope="col">Exercise</th>
+                                <th scope="col">Language</th>
+                                <th scope="col">Status</th>
+                                <th scope="col">Date Submitted</th>
+                                <th scope="col">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="submission-history-table-body"></tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <dialog class="history-modal" id="answer-history-modal">
+        <header class="history-modal-header">
+            <h2 id="answer-history-title">Answer History</h2>
+            <button class="history-modal-close" type="button" aria-label="Close answer history">X</button>
+        </header>
+        <div class="history-modal-body" id="answer-history-body"></div>
+    </dialog>
+
+    <div class="pixel-cursor" aria-hidden="true"></div>
+    <script src="js\script.js"></script>
+    <script src="js\history.js"></script>
+</body>
+
+</html>
