@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lesson 2 Quiz | CompiLore</title>
+
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/shared.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/lesson.css">
+    <link rel="stylesheet" href="css/quiz.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="sidebar-brand">
+                <img src="assets/logo/COMPILORE_Comp_NavLogo.png" alt="CompiLore Logo">
+                <span>CompiLore_</span>
+            </div>
+
+            <section class="sidebar-player" aria-label="Player profile">
+                <div class="sidebar-player-avatar">
+                    <img id="dashboard-avatar"
+                         src="assets/avatars/COMPILORE_Witch.png"
+                         alt="Your Avatar">
+                </div>
+                <div class="sidebar-player-info">
+                    <span class="sidebar-player-label">PLAYER PROFILE</span>
+                    <strong id="profile-display-name">Adventurer</strong>
+                </div>
+            </section>
+
+            <nav class="sidebar-nav">
+                <span class="nav-label">MAIN MENU</span>
+
+                <a href="dashboard.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="assets/icons/COMPILORE_Dashboard Icon.png" alt="">
+                    </span>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="lesson.html" class="sidebar-link active">
+                    <span class="nav-icon">
+                        <img src="assets/icons/COMPILORE_NVLesson Icon.png" alt="">
+                    </span>
+                    <span>Lessons</span>
+                </a>
+
+                <div class="sidebar-subnav" aria-label="Available lessons">
+                    <div class="sidebar-subnav-group">
+                        <a href="lesson-1.html">Introduction to C</a>
+                        <div class="sidebar-subnav-children" aria-label="Lesson 1 pages">
+                            <a href="lesson-1-quiz.html">Lesson 1 Quiz</a>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-subnav-group">
+                        <a href="lesson-2.html">Variables and Data Types</a>
+                        <div class="sidebar-subnav-children" aria-label="Lesson 2 pages">
+                            <a href="lesson-2-quiz.html" aria-current="page">Lesson 2 Quiz</a>
+                        </div>
+                    </div>
+
+                    <a href="lesson-3.html">Operators in C</a>
+                </div>
+
+                <a href="quest.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="assets/icons/COMPILORE_NVQuest Icon.png" alt="">
+                    </span>
+                    <span>Quests</span>
+                </a>
+
+                <a href="code-lab.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="assets/icons/COMPILORE_NVCode Icon.png" alt="">
+                    </span>
+                    <span>Code Lab</span>
+                </a>
+
+                <a href="achievements.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="assets/icons/COMPILORE_NVAchievement Icon.png" alt="">
+                    </span>
+                    <span>Achievements</span>
+                </a>
+
+                <span class="nav-label account-label">ACCOUNT</span>
+
+                <a href="profile-edit.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="assets/icons/COMPILORE_My Profile Icon.png" alt="">
+                    </span>
+                    <span>My Profile</span>
+                </a>
+
+                <a href="history.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="assets/icons/COMPILORE_History Icon.png" alt="">
+                    </span>
+                    <span>History</span>
+                </a>
+
+                <a href="login.html" class="sidebar-link logout-link">
+                    <span class="nav-icon">
+                        <img src="assets/icons/COMPILORE_LogOut Icon.png" alt="">
+                    </span>
+                    <span>Log Out</span>
+                </a>
+            </nav>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="dashboard-main">
+
+            <header class="dashboard-header">
+                <div class="welcome-text">
+                    <span class="welcome-label">LESSON 2 • QUIZ</span>
+                    <h1>VARIABLES, DATA TYPES & OPERATORS</h1>
+                    <p>Test your understanding of variables, data types, and operators in C.</p>
+                </div>
+            </header>
+
+            <section class="lesson-content">
+
+                <!-- INTRODUCTION -->
+                <div class="lesson-topic">
+
+                    <span class="lesson-number">QUIZ</span>
+                    <h2>Variables, Data Types, and Operators in C</h2>
+
+                    <p>
+                        Answer the following questions to test what you have learned
+                        from Lesson 2.
+                    </p>
+
+                    <p><strong>Difficulty:</strong> Beginner</p>
+                    <p><strong>Total Questions:</strong> 15</p>
+                    <p><strong>Instructions:</strong> Each question is worth 1 point.</p>
+
+                </div>
+
+                <!-- QUIZ FORM -->
+                <form id="quizForm">
+
+                    <!-- PART I: VARIABLES AND DATA TYPES -->
+                    <section class="quiz-part" aria-labelledby="part-variables-title">
+
+                        <h2 id="part-variables-title">Part I. Variables and Data Types</h2>
+
+                        <!-- QUESTION 1 -->
+                        <div class="lesson-topic quiz-question" role="group" aria-labelledby="q1-title">
+
+                            <h3 id="q1-title">1. What is the main purpose of a variable in C programming?</h3>
+
+                            <label>
+                                <input type="radio" name="q1" value="A" required>
+                                A. To execute a program
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q1" value="B">
+                                B. To store data in memory
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q1" value="C">
+                                C. To display output
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q1" value="D">
+                                D. To stop a program
+                            </label>
+
+                        </div>
+
+                        <!-- QUESTION 2 -->
+                        <div class="lesson-topic quiz-question" role="group" aria-labelledby="q2-title">
+
+                            <h3 id="q2-title">2. Which type is commonly used to store a single-precision decimal value such as 89.75?</h3>
+
+                            <label>
+                                <input type="radio" name="q2" value="A" required>
+                                A. int
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q2" value="B">
+                                B. char
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q2" value="C">
+                                C. float
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q2" value="D">
+                                D. double
+                            </label>
+
+                        </div>
+
+                        <!-- QUESTION 3 -->
+                        <div class="lesson-topic quiz-question" role="group" aria-labelledby="q3-title">
+
+                            <h3 id="q3-title">3. What is the difference between variable declaration and initialization?</h3>
+
+                            <label>
+                                <input type="radio" name="q3" value="A" required>
+                                A. Declaration assigns a value, while initialization deletes it.
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q3" value="B">
+                                B. Declaration creates a variable, while initialization gives it an initial value.
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q3" value="C">
+                                C. Both perform exactly the same task.
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q3" value="D">
+                                D. Initialization is used only for characters.
+                            </label>
+
+                        </div>
+
+                        <!-- QUESTION 4 -->
+                        <div class="lesson-topic quiz-question" role="group" aria-labelledby="q4-title">
+
+                            <h3 id="q4-title">
+                                4. What will be the value of age after executing this statement?
+                            </h3>
+
+                            <pre class="code-example"><code>int age = 18;
+age = 21;</code></pre>
+
+                            <label>
+                                <input type="radio" name="q4" value="A" required>
+                                A. 18
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q4" value="B">
+                                B. 21
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q4" value="C">
+                                C. 39
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q4" value="D">
+                                D. 0
+                            </label>
+
+                        </div>
+
+                        <!-- QUESTION 5 -->
+                        <div class="lesson-topic quiz-question" role="group" aria-labelledby="q5-title">
+
+                            <h3 id="q5-title">5. Which data type is used to store a single character?</h3>
+
+                            <label>
+                                <input type="radio" name="q5" value="A" required>
+                                A. int
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q5" value="B">
+                                B. float
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q5" value="C">
+                                C. double
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q5" value="D">
+                                D. char
+                            </label>
+
+                        </div>
+
+                        <!-- QUESTION 6 -->
+                        <div class="lesson-topic quiz-question" role="group" aria-labelledby="q6-title">
+
+                            <h3 id="q6-title">6. What does the format specifier %f commonly represent in printf()?</h3>
+
+                            <label>
+                                <input type="radio" name="q6" value="A" required>
+                                A. Integer
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q6" value="B">
+                                B. Character
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q6" value="C">
+                                C. Floating-point value
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q6" value="D">
+                                D. String
+                            </label>
+
+                        </div>
+
+                        <!-- QUESTION 7 -->
+                        <div class="lesson-topic quiz-question" role="group" aria-labelledby="q7-title">
+
+                            <h3 id="q7-title">7. What will be displayed by the following code?</h3>
+
+                            <pre class="code-example"><code>int number = 10;
+printf("%d", number);</code></pre>
+
+                            <label>
+                                <input type="radio" name="q7" value="A" required>
+                                A. number
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q7" value="B">
+                                B. 10
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q7" value="C">
+                                C. %d
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q7" value="D">
+                                D. Error
+                            </label>
+
+                        </div>
+
+                        <!-- QUESTION 8 -->
+                        <div class="lesson-topic quiz-question" role="group" aria-labelledby="q8-title">
+
+                            <h3 id="q8-title">8. Which statement correctly declares and initializes a character variable?</h3>
+
+                            <label>
+                                <input type="radio" name="q8" value="A" required>
+                                A. char letter = A;
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q8" value="B">
+                                B. int letter = 'A';
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q8" value="C">
+                                C. char letter = 'A';
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q8" value="D">
+                                D. letter char = 'A';
+                            </label>
+
+                        </div>
+
+                    </section>
+
+                    <!-- PART II: OPERATORS -->
+                    <section class="quiz-part" aria-labelledby="part-operators-title">
+
+                        <h2 id="part-operators-title">Part II. Operators in C</h2>
+
+                        <!-- QUESTION 9 -->
+                        <div class="lesson-topic quiz-question" role="group" aria-labelledby="q9-title">
+
+                            <h3 id="q9-title">9. What is the result of the following expression?</h3>
+
+                            <pre class="code-example"><code>int result = 15 + 5 * 2;</code></pre>
+
+                            <label>
+                                <input type="radio" name="q9" value="A" required>
+                                A. 40
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q9" value="B">
+                                B. 25
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q9" value="C">
+                                C. 30
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q9" value="D">
+                                D. 20
+                            </label>
+
+                        </div>
+
+                        <!-- QUESTION 10 -->
+                        <div class="lesson-topic quiz-question" role="group" aria-labelledby="q10-title">
+
+                            <h3 id="q10-title">10. Which operator is used to find the remainder after division?</h3>
+
+                            <label>
+                                <input type="radio" name="q10" value="A" required>
+                                A. /
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q10" value="B">
+                                B. *
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q10" value="C">
+                                C. %
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q10" value="D">
+                                D. +
+                            </label>
+
+                        </div>
+
+                        <!-- QUESTION 11 -->
+                        <div class="lesson-topic quiz-question" role="group" aria-labelledby="q11-title">
+
+                            <h3 id="q11-title">11. What is the result of 17 % 5?</h3>
+
+                            <label>
+                                <input type="radio" name="q11" value="A" required>
+                                A. 2
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q11" value="B">
+                                B. 3
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q11" value="C">
+                                C. 5
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q11" value="D">
+                                D. 12
+                            </label>
+
+                        </div>
+
+                        <!-- QUESTION 12 -->
+                        <div class="lesson-topic quiz-question" role="group" aria-labelledby="q12-title">
+
+                            <h3 id="q12-title">12. Which operator checks whether two values are equal?</h3>
+
+                            <label>
+                                <input type="radio" name="q12" value="A" required>
+                                A. =
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q12" value="B">
+                                B. ==
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q12" value="C">
+                                C. !=
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q12" value="D">
+                                D. &gt;=
+                            </label>
+
+                        </div>
+
+                        <!-- QUESTION 13 -->
+                        <div class="lesson-topic quiz-question" role="group" aria-labelledby="q13-title">
+
+                            <h3 id="q13-title">13. What will be the value of x after executing the following code?</h3>
+
+                            <pre class="code-example"><code>int x = 10;
+x += 5;</code></pre>
+
+                            <label>
+                                <input type="radio" name="q13" value="A" required>
+                                A. 5
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q13" value="B">
+                                B. 10
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q13" value="C">
+                                C. 15
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q13" value="D">
+                                D. 50
+                            </label>
+
+                        </div>
+
+                    </section>
+
+                    <!-- PART III: TRUE OR FALSE -->
+                    <section class="quiz-part" aria-labelledby="part-true-false-title">
+
+                        <h2 id="part-true-false-title">Part III. True or False</h2>
+
+                        <!-- QUESTION 14 -->
+                        <div class="lesson-topic quiz-question" role="group" aria-labelledby="q14-title">
+
+                            <h3 id="q14-title">
+                                14. The && operator returns true only when both conditions are true.
+                            </h3>
+
+                            <label>
+                                <input type="radio" name="q14" value="True" required>
+                                True
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q14" value="False">
+                                False
+                            </label>
+
+                        </div>
+
+                        <!-- QUESTION 15 -->
+                        <div class="lesson-topic quiz-question" role="group" aria-labelledby="q15-title">
+
+                            <h3 id="q15-title">
+                                15. The assignment operator = and equality operator == have the same purpose in C programming.
+                            </h3>
+
+                            <label>
+                                <input type="radio" name="q15" value="True" required>
+                                True
+                            </label>
+
+                            <label>
+                                <input type="radio" name="q15" value="False">
+                                False
+                            </label>
+
+                        </div>
+
+                    </section>
+
+                    <!-- SUBMIT BUTTON -->
+                    <div class="lesson-footer">
+                        <button type="submit" class="btn btn-continue">
+                            Submit Quiz
+                        </button>
+                    </div>
+
+                </form>
+
+                <!-- QUIZ RESULTS -->
+                <div
+                    class="lesson-topic"
+                    id="quizResults"
+                    role="region"
+                    aria-labelledby="quiz-results-title"
+                    tabindex="-1"
+                    hidden
+                >
+
+                    <h2 id="quiz-results-title">Quiz Results</h2>
+
+                    <h3 id="scoreText"></h3>
+
+                    <p id="resultMessage"></p>
+
+                    <p id="saveStatus" role="status" aria-live="polite"></p>
+
+                    <div id="answerReview"></div>
+
+                    <div class="lesson-footer">
+
+                        <button type="button" class="btn btn-continue" id="retryQuiz">
+                            Retry Quiz
+                        </button>
+
+                        <a href="lesson-2.html" class="btn btn-continue">
+                            Back to Lesson 2
+                        </a>
+
+                        <a href="lesson.html" class="btn btn-continue">
+                            Back to Lesson List
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <div class="pixel-cursor" aria-hidden="true"></div>
+
+    <script src="js/script.js"></script>
+    <script src="js/lesson-2-quiz.js"></script>
+
+</body>
+</html>
