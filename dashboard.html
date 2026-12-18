@@ -1,0 +1,305 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | CompiLore</title>
+
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/shared.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <!-- Logo -->
+            <div class="sidebar-brand">
+                <img src="assets\logo\COMPILORE_Comp_NavLogo.png" alt="CompiLore Logo">
+                <span>CompiLore_</span>
+            </div>
+
+            <section class="sidebar-player" aria-label="Player profile">
+                <div class="sidebar-player-avatar">
+                    <img id="dashboard-avatar"
+                         src="assets\avatars\COMPILORE_Witch.png"
+                         alt="Your Avatar">
+                </div>
+                <div class="sidebar-player-info">
+                    <span class="sidebar-player-label">PLAYER PROFILE</span>
+                    <strong id="profile-display-name">Adventurer</strong>
+                </div>
+            </section>
+
+            <!-- Nav -->
+            <nav class="sidebar-nav">
+
+                <span class="nav-label">MAIN MENU</span>
+
+                <a href="dashboard.html" class="sidebar-link active">
+                    <span class="nav-icon">
+                        <img src="assets\icons\COMPILORE_Dashboard Icon.png" alt="">
+                    </span>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="lesson.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="assets\icons\COMPILORE_NVLesson Icon.png" alt="">
+                    </span>
+                    <span>Lessons</span>
+                </a>
+
+                <a href="quest.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="assets\icons\COMPILORE_NVQuest Icon.png" alt="">
+                    </span>
+                    <span>Quests</span>
+                </a>
+
+                <a href="code-lab.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="assets\icons\COMPILORE_NVCode Icon.png" alt="">
+                    </span>
+                    <span>Code Lab</span>
+                </a>
+
+                <a href="achievements.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="assets\icons\COMPILORE_NVAchievement Icon.png" alt="">
+                    </span>
+                    <span>Achievements</span>
+                </a>
+
+                <span class="nav-label account-label">ACCOUNT</span>
+
+                <a href="profile-edit.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="assets\icons\COMPILORE_My Profile Icon.png" alt="">
+                    </span>
+                    <span>My Profile</span>
+                </a>
+
+                <a href="history.html" class="sidebar-link">
+                    <span class="nav-icon">
+                        <img src="\assets\icons\COMPILORE_History Icon.png" alt="">
+                    </span>
+                    <span>History</span>
+                </a>
+
+                <a href="login.html" class="sidebar-link logout-link">
+                    <span class="nav-icon">
+                        <img src="assets\icons\COMPILORE_LogOut Icon.png" alt="">
+                    </span>
+                    <span>Log Out</span>
+                </a>
+
+            </nav>
+
+        </aside>
+
+
+        <!-- Content -->
+        <main class="dashboard-main">
+
+            <!-- Welcome -->
+            <header class="dashboard-header">
+
+                <div class="welcome-text">
+                    <span class="welcome-label">YOUR ADVENTURE CONTINUES</span>
+                    <h1>Welcome back, <span id="dashboard-name">Adventurer</span>!</h1>
+                    <p>Ready to continue your journey into the world of C programming?</p>
+                </div>
+
+            </header>
+
+
+            <!-- Status -->
+            <section class="player-status">
+
+                <div class="status-card level-card">
+                    <div class="status-icon">
+                        <img src="assets\icons\COMPILORE_Level Icon.png" alt="Level icon">
+                    </div>
+                    <div class="status-info">
+                        <span class="status-label">CURRENT LEVEL</span>
+                        <h2>Level 1</h2>
+                        <p>Novice Coder</p>
+                        <div class="level-progress" aria-label="Level progress">
+                            <div class="level-progress-heading">
+                                <span>PROGRESS</span>
+                                <span id="xp-percentage">0%</span>
+                            </div>
+                            <div class="xp-progress-bar">
+                                <div class="xp-progress-fill" id="xp-progress-fill"></div>
+                            </div>
+                            <small><span id="xp-remaining">100</span> XP until Level 2</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="status-card xp-card">
+                    <div class="status-icon">
+                        <img src="assets/icons/COMPILORE_Exp%20Icon.png" alt="Experience icon">
+                    </div>
+                    <div class="status-info">
+                        <span class="status-label">EXPERIENCE POINTS</span>
+                        <h2><span id="current-xp">0</span> XP</h2>
+                        <p>Keep learning to earn more!</p>
+                    </div>
+                </div>
+
+                <div class="status-card streak-card">
+                    <div class="status-icon">
+                        <img src="assets\icons\COMPILORE_Streak Icon.png" alt="Streak icon">
+                    </div>
+                    <div class="status-info">
+                        <span class="status-label">LEARNING STREAK</span>
+                        <h2><span id="learning-streak">0</span> Days</h2>
+                        <p>Keep your streak going!</p>
+                    </div>
+                </div>
+
+                <div class="status-card completed-card">
+                    <div class="status-icon">
+                        <img src="assets\icons\COMPILORE_Completed Icon.png" alt="Completed icon">
+                    </div>
+                    <div class="status-info">
+                        <span class="status-label">COMPLETED LESSONS</span>
+                        <h2><span id="completed-lessons">0</span> Lessons</h2>
+                        <p>Lessons conquered</p>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- Continue Learning -->
+            <section class="continue-section">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="section-label">PICK UP WHERE YOU LEFT OFF</span>
+                        <h2>Continue Learning</h2>
+                    </div>
+                </div>
+
+                <div class="continue-card">
+
+                    <div class="lesson-icon icon-tile">
+                        <img id="continue-lesson-icon" src="assets\icons\COMPILORE_IntroToC%20Icon.png" alt="">
+                    </div>
+
+                    <div class="lesson-info">
+                        <span class="lesson-category" id="continue-lesson-category">C PROGRAMMING • BEGINNER</span>
+                        <h3 id="continue-lesson-title">Introduction to C Programming</h3>
+                        <p id="continue-lesson-description">Discover the basics of C and write your very first program.</p>
+
+                        <div class="lesson-progress">
+                            <div class="lesson-progress-bar">
+                                <div class="lesson-progress-fill" style="width: 0%;"></div>
+                            </div>
+                            <span>0% Completed</span>
+                        </div>
+                    </div>
+
+                    <a href="lesson-1.html" class="btn btn-continue" id="continue-lesson-link">CONTINUE</a>
+
+                </div>
+
+            </section>
+
+
+            <!-- Learning Tools -->
+            <section class="learning-section">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="section-label">EXPLORE YOUR ADVENTURE</span>
+                        <h2>Your Learning Path</h2>
+                    </div>
+                </div>
+
+                <div class="learning-grid">
+
+                    <a href="lesson.html" class="learning-card lessons-card">
+                        <div class="learning-icon icon-tile">
+                            <img src="assets\icons\COMPILORE_Lesson Icon.png" alt="Lesson icon">
+                        </div>
+                        <h3>Lessons</h3>
+                        <p>Learn programming concepts one step at a time.</p>
+                        <span class="card-link">Explore Lessons →</span>
+                    </a>
+
+                    <a href="quest.html" class="learning-card quests-card">
+                        <div class="learning-icon icon-tile">
+                            <img src="assets\icons\COMPILORE_Quest Icon.png" alt="Quest icon">
+                            </div>
+                        <h3>Quests</h3>
+                        <p>Complete challenges and test your knowledge.</p>
+                        <span class="card-link">View Quests →</span>
+                    </a>
+
+                    <a href="code-lab.html" class="learning-card codelab-card">
+                        <div class="learning-icon icon-tile">
+                            <img src="assets\icons\COMPILORE_Code Icon.png" alt="Code icon">
+                        </div>
+                        <h3>Code Lab</h3>
+                        <p>Write, run, and experiment with C programs.</p>
+                        <span class="card-link">Enter Code Lab →</span>
+                    </a>
+
+                    <a href="achievements.html" class="learning-card achievements-card">
+                        <div class="learning-icon icon-tile">
+                            <img src="assets\icons\COMPILORE_Achievement Icon.png" alt="Achievement icon">
+                        </div>
+                        <h3>Achievements</h3>
+                        <p>Track your milestones and earned rewards.</p>
+                        <span class="card-link">View Achievements →</span>
+                    </a>
+
+                </div>
+
+            </section>
+
+
+            <!-- Recent Activity -->
+            <section class="recent-activity">
+
+                <span class="section-label">YOUR RECENT PROGRESS</span>
+                <h2>Recent Activity</h2>
+
+                <div class="activity-list" id="activity-list">
+
+                    <div class="activity-empty">
+                        <span class="activity-icon icon-tile">
+                            <img src="assets\icons\COMPILORE_Adventure Icon.png" alt="Adventure icon">
+                        </span>
+                        <p>Your adventure is just beginning!</p>
+                        <small>Completed lessons and challenges will appear here.</small>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <div class="pixel-cursor" aria-hidden="true"></div>
+    <script src="js/script.js"></script>
+    <script src="js/lesson-progress.js"></script>
+    <script src="js/dashboard.js"></script>
+
+</body>
+</html>
